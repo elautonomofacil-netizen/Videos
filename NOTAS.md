@@ -34,3 +34,4 @@
 - Voces pedidas a Cyn: v17 "Facturé en diciembre y cobro en enero" (IVA por fecha de factura → 4T, plazo 1 feb 2027).
 - Test A/B (app grabada con Playwright, sin voces): A = gancho dinero «Facturas 2.000 €… ¿cuánto es TUYO?» jue 3 dic 18:00 · B = demo «Factura en PDF en 15 s» vie 4 dic 18:00. El domingo 6 comparar visualizaciones y retención → el ganador (o el vídeo cronómetro) se promociona pagando.
 - Pedido de Cyn (29 nov): vídeo formato cronómetro «Un autónomo hace su trimestre en 10 minutos con el kit» (<90 s, personaje animado, tarjetas con cifras, palabra resaltada). Candidato a vídeo de pago. Ojo: el kit calcula; la presentación se hace en la Sede de la AEAT.
+- Vídeo 17 (IVA factura dic/cobro ene, voces de Cyn, escenario despacho menta) programado lun 7 dic 18:00.
