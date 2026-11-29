@@ -18,9 +18,17 @@
 | 20–26 oct | 7 | ~270 (picos 812, 804, 2.305) | 8–29 | 12 → 18 |
 | 27 oct–4 nov | 7 | ~757 | 1–10 | 19 → 33 |
 | 6–20 nov | 6 | ~700 | 1–7 | 34 → 35 |
+| 21–28 nov | 5 | vídeos ~650 · carruseles ~190 | 0–5 | 35 → 35 |
 - Calculadora gratis: web https://elautonomofacil-netizen.github.io/Videos/calculadora/ · Gumroad gratis https://elautonomofacil.gumroad.com/l/jqhpuh · instalable como app. Promocionarla en todos los CTA ("calculadora gratis en mi perfil").
 - App del kit: https://elautonomofacil-netizen.github.io/Videos/kit/ (el código de acceso solo va en el Content de Gumroad, nunca en este repo público). Calendario: kit/calendario.ics.
 - REGLA: nunca enseñar en vídeos/carruseles/imágenes el enlace de la app del kit ni el código (recortar barra de Safari y pantalla del código).
 - iPhone: la app instalada tiene almacenamiento propio → pedir instalar primero y poner el código desde el icono (aviso añadido en la pantalla del código).
 - Lanzamiento app: vídeo martes 1 dic 18:00 (4 redes); carrusel 13 "6 cosas que hace" miércoles 2 dic 10:00 (TikTok + Facebook).
 - Pendiente de Cyn: repo privado kit-app + Netlify; activar clave única por venta en Gumroad (license key) y pasar product_id; subir portada/miniatura/descripción nuevas a Gumroad.
+
+## Revisión 29 nov
+- Vídeos (v16 efectivo 658, plazo 564, enero 716) ~3,5x más visualizaciones que carruseles (Black Friday 205, modelos 175), aunque los carruseles ya llevan música. Seguidores estancados en 35. Likes 0–5, comentarios 0.
+- Decisión: menos carruseles (máx. 2–3/semana) y más vídeos. Fin de semana sin publicar. Ganchos de dilema/dinero.
+- Idea para automatizar vídeos sin voces de Cyn: grabar la app del kit con Playwright (datos de ejemplo, sin URL ni código) y montar vídeos tipo "kit por dentro" (~700 visualizaciones).
+- Programado: carrusel 14 (facturas viejas, estilo coral) jueves 3 dic 10:00/10:01.
+- Voces pedidas a Cyn: v17 "Facturé en diciembre y cobro en enero" (IVA por fecha de factura → 4T, plazo 1 feb 2027).
