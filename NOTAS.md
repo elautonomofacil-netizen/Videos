@@ -37,3 +37,4 @@
 - Vídeo 17 (IVA factura dic/cobro ene, voces de Cyn, escenario despacho menta) programado lun 7 dic 18:00.
 - Vídeo cronómetro (trimestre en 9:52, Nuria en la cocina, 67 s, sin voces) hecho 29 nov. Propuesto mar 8 dic 18:00, esperando OK de Cyn. Candidato a vídeo de pago.
 - 30 nov: Cyn aprueba el cronómetro → programado mar 8 dic 18:00. Pide versión 2 más parecida a los ejemplos de TikTok: fondos que cambian (no siempre el mismo), quizá con voz. Padres probaron la app: les gusta, sin fallos.
+- 30 nov: Cyn mandó 2 ejemplos TikTok (casa del árbol 3D; monigotes de tiza con narrador). Claves: voz narradora todo el vídeo, escena nueva cada 2-3 s, subtítulos palabra a palabra con 1 palabra roja. Hecho Video_Tiza_Trimestre (44 s, voz narrador de Cyn). Cyn se ofrece a grabar 1 voz al día (~10 min).
