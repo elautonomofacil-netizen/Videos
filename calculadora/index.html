@@ -116,7 +116,7 @@ select{appearance:auto}
     <div class="line"><span>IRPF real del año (aprox.)</span><b id="r_irpfreal">–</b></div>
     <div class="line"><span>Lo que habrás adelantado</span><b id="r_adel">–</b></div>
     <div class="big" id="r_rentabox"><small id="r_rentalbl">En la renta</small><strong id="r_renta">–</strong></div>
-    <p class="note">Estimación orientativa con la escala general del IRPF, el mínimo personal y familiar y un 5 % de gastos de difícil justificación (máx. 2.000 €). Tu comunidad autónoma y otras deducciones pueden cambiarlo un poco. Los gastos se calculan con IVA del 21 %.</p>
+    <p class="note">Estimación orientativa con la escala general del IRPF, el mínimo personal y familiar y un 10 % de gastos de difícil justificación (máx. 3.000 €, nuevo desde la renta de 2026). Tu comunidad autónoma y otras deducciones pueden cambiarlo un poco. Los gastos se calculan con IVA del 21 %.</p>
   </div>
 
   <div class="card" style="background:#fff3c4">
@@ -151,7 +151,7 @@ function calc(){
   const adelMes=ret>0?0:Math.max(0,0.20*rendMes-minor/3);
   // IRPF real anual (estimación)
   const R=Math.max(0,rendMes*12);
-  const dj=Math.min(2000,R*0.05);
+  const dj=Math.min(3000,R*0.10);
   const base=Math.max(0,R-dj);
   const minimo=5550+minDesc(hijos)*mitad;
   const irpfReal=Math.max(0,escala(base)-escala(Math.min(minimo,base)));

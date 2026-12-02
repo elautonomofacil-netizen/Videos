@@ -140,4 +140,18 @@ DESCRIPTION:Mañana: IVA y IRPF del 4.º trimestre 2027 + resumen anual (303, 13
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:kitaf-20270331-ivaanual@elautonomofacil
+DTSTAMP:20261202T160000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:⏰ Último día para acogerte al IVA anual (opcional)
+DESCRIPTION:Solo si en 2026 facturaste 85.000 € o menos y quieres presentar el IVA una vez al año. Declaración censal en marzo de 2027. Pendiente de convalidación del RDL 43/2026. Kit del autónomo · El Autónomo Fácil
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:En 7 días: último día para acogerte al IVA anual (opcional)
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
 END:VCALENDAR

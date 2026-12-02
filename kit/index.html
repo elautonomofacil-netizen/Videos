@@ -186,7 +186,7 @@ function saveMe(){const f=k=>$('#m_'+k).value.trim();LS.set('me',{nombre:f('nomb
 const ESC=[[12450,.19],[20200,.24],[35200,.30],[60000,.37],[300000,.45],[Infinity,.47]];
 function escala(b){let t=0,p=0;for(const [l,r] of ESC){if(b<=p)break;t+=(Math.min(b,l)-p)*r;p=l}return t}
 function minDesc(n){const v=[2400,2700,4000,4500];let s=0;for(let i=0;i<n;i++)s+=v[Math.min(i,3)];return s}
-function irpfAnual(R,hijos,mitad){const dj=Math.min(2000,Math.max(0,R)*0.05);const base=Math.max(0,R-dj);const mn=5550+minDesc(hijos)*mitad;return Math.max(0,escala(base)-escala(Math.min(mn,base)))}
+function irpfAnual(R,hijos,mitad){const dj=Math.min(3000,Math.max(0,R)*0.10);const base=Math.max(0,R-dj);const mn=5550+minDesc(hijos)*mitad;return Math.max(0,escala(base)-escala(Math.min(mn,base)))}
 // Cuota 2026 (31,5 % de la base mínima de cada tramo)
 const TRAMOS=[[670,205.88,'Reducida 1'],[900,226.47,'Reducida 2'],[1166.69,267.65,'Reducida 3'],[1300,299.56,'General 1'],[1500,302.65,'General 2'],[1700,302.65,'General 3'],[1850,360.29,'General 4'],[2030,380.88,'General 5'],[2330,401.47,'General 6'],[2760,427.21,'General 7'],[3190,452.94,'General 8'],[3620,478.68,'General 9'],[4050,504.41,'General 10'],[6000,545.59,'General 11'],[Infinity,607.35,'General 12']];
 let calcTab='mes';
@@ -211,7 +211,7 @@ function calcMes(){
   const run=()=>{
     s.B=numIn($('#B').value);s.G=numIn($('#G').value);s.C=numIn($('#C').value);s.minor=+$('#minor').value;LS.set('cmes',s);
     const gB=s.G/1.21,gI=s.G-gB,entra=s.B*(1+ +s.iva- +s.ret),ivaP=Math.max(0,s.B*s.iva-gI),rend=s.B-gB-s.C;
-    const adel=+s.ret>0?0:Math.max(0,.2*rend-s.minor/3);
+    const adel=+s.ret>0?0:Math.max(0,.19*rend-s.minor/3);
     const real=irpfAnual(rend*12,+s.hijos,+s.mitad);const tuyo=s.B-gB-s.C-real/12;
     const adelA=+s.ret>0?s.B*s.ret*12:adel*12,dif=real-adelA;
     $('#mr').innerHTML=`<h2 style="margin-top:0">Tu mes</h2>
@@ -222,7 +222,7 @@ function calcMes(){
     <div class="line neg"><span>Gastos</span><b>− ${eur(s.G)}</b></div>
     <div class="bigres"><small>Lo que es TUYO de verdad</small><strong>${eur(tuyo)}</strong><small>ya contando lo que te toque en la renta</small></div>
     <div class="line" style="margin-top:10px"><span>En la renta del año (aprox.)</span><b>${Math.abs(dif)<50?'En paz 👌':dif<0?'Te devuelven '+eur(-dif):'Pagas '+eur(dif)}</b></div>
-    <p class="note">Orientativo: escala general del IRPF, mínimo personal y familiar y 5 % de gastos de difícil justificación (máx. 2.000 €). Tu comunidad puede cambiarlo un poco.</p>`;
+    <p class="note">Orientativo: escala general del IRPF, mínimo personal y familiar y 10 % de gastos de difícil justificación (máx. 3.000 €, nuevo desde 2026). El adelanto del 130 se calcula al 19 % (desde 2027). Tu comunidad puede cambiarlo un poco.</p>`;
   };
   ['B','G','C'].forEach(i=>$('#'+i).addEventListener('input',run));$('#minor').onchange=run;
   bindSeg('iva',v=>{s.iva=+v;run()});bindSeg('ret',v=>{s.ret=+v;run()});bindSeg('hijos',v=>{s.hijos=+v;run()});bindSeg('mitad',v=>{s.mitad=+v;run()});
@@ -236,20 +236,21 @@ function calcTri(){
   ${segHTML('tq',[[0,'1T'],[1,'2T'],[2,'3T'],[3,'4T']],triQ)}
   ${rows.map(([k,t])=>`<label>${t}</label><input data-k="${k}" class="tqi" inputmode="decimal" value="${d.q[triQ][k]??''}">`).join('')}
   <button class="btn ghost sm" style="margin-top:12px" onclick="autoIVA()">Poner el IVA al 21 % automáticamente</button>
+  <label>Año</label><select id="tyear"><option value="0.19" ${(d.rate??0.19)==0.19?'selected':''}>2027 (130 al 19 %)</option><option value="0.2" ${d.rate==0.2?'selected':''}>2026 (130 al 20 %)</option></select>
   <label>Lo que ganaste neto el año pasado</label><select id="tminor">${[[0,'Más de 12.000 €'],[25,'11.000–12.000 €'],[50,'10.000–11.000 €'],[75,'9.000–10.000 €'],[100,'9.000 € o menos']].map(([v,t])=>`<option value="${v}" ${+d.minor===v?'selected':''}>${t}</option>`).join('')}</select>
   </div><div class="card" id="tr"></div>`;
   const run=()=>{
-    document.querySelectorAll('.tqi').forEach(e=>{d.q[triQ][e.dataset.k]=e.value});d.minor=+$('#tminor').value;LS.set('ctri',d);
+    document.querySelectorAll('.tqi').forEach(e=>{d.q[triQ][e.dataset.k]=e.value});d.minor=+$('#tminor').value;d.rate=+$('#tyear').value;LS.set('ctri',d);
     let acR=0,acRet=0,acPag=0,out='';
     for(let i=0;i<4;i++){const q=d.q[i];const v=k=>numIn(q[k]);
       const iva=v('ivar')-v('ivas');acR+=v('ing')-v('gas')-v('cuo');acRet+=v('ret');
-      const p130=Math.max(0,.2*Math.max(0,acR)-acRet-acPag-d.minor);acPag+=p130;
+      const p130=Math.max(0,(d.rate??0.19)*Math.max(0,acR)-acRet-acPag-d.minor);acPag+=p130;
       const empty=!q.ing&&!q.gas;
       out+=`<tr style="${i===triQ?'background:#fff3c4':''}"><td><b>${i+1}T</b></td><td>${empty?'–':(iva<0?'<span style="color:var(--green)">'+eur(-iva)+' a compensar</span>':eur(iva))}</td><td>${empty?'–':eur(p130)}</td></tr>`}
     $('#tr').innerHTML=`<h2 style="margin-top:0">Lo que te toca pagar</h2><table class="q"><tr><th>Trimestre</th><th>303 · IVA</th><th>130 · IRPF</th></tr>${out}</table>
-    <p class="note">El 130 es el 20 % de lo que llevas ganado en el año, menos lo que ya pagaste en trimestres anteriores y las retenciones. Si al menos el 70 % de tus facturas llevan retención, no tienes que presentar el 130. Si el 303 sale a compensar, se descuenta en el siguiente (en el 4T puedes pedir la devolución).</p>`;
+    <p class="note">El 130 es el ${Math.round((d.rate??0.19)*100)} % de lo que llevas ganado en el año (desde 2027, el 19 % si facturas menos de 250.000 €), menos lo que ya pagaste en trimestres anteriores y las retenciones. Si al menos el 70 % de tus facturas llevan retención, no tienes que presentar el 130. Si el 303 sale a compensar, se descuenta en el siguiente (en el 4T puedes pedir la devolución).</p>`;
   };
-  document.querySelectorAll('.tqi').forEach(e=>e.addEventListener('input',run));$('#tminor').onchange=run;
+  document.querySelectorAll('.tqi').forEach(e=>e.addEventListener('input',run));$('#tminor').onchange=run;$('#tyear').onchange=run;
   bindSeg('tq',v=>{run();triQ=+v;calcTri()});
   window.autoIVA=()=>{const q=d.q[triQ];const ing=numIn(q.ing),g=numIn(q.gas);if(ing)document.querySelector('.tqi[data-k="ivar"]').value=(ing*0.21).toFixed(2);if(g)document.querySelector('.tqi[data-k="ivas"]').value=(g*0.21).toFixed(2);run()};
   run();
@@ -280,7 +281,7 @@ function calcRenta(){
     const real=irpfAnual(s.R,+s.hijos,+s.mitad),dif=real-s.pag-s.ret;
     $('#rr').innerHTML=`<div class="line"><span>IRPF real del año (aprox.)</span><b>${eur(real)}</b></div><div class="line"><span>Ya adelantado</span><b>${eur(s.pag+s.ret)}</b></div>
     <div class="bigres"><small>${Math.abs(dif)<50?'En la renta':dif<0?'Hacienda te devolvería unos':'Tendrías que pagar unos'}</small><strong>${Math.abs(dif)<50?'En paz 👌':eur(Math.abs(dif))}</strong></div>
-    <p class="note">Orientativo: escala general del IRPF, mínimo personal (5.550 €) y por hijos, y 5 % de gastos de difícil justificación (máx. 2.000 €). Tu comunidad autónoma y otras deducciones pueden cambiarlo.</p>`};
+    <p class="note">Orientativo: escala general del IRPF, mínimo personal (5.550 €) y por hijos, y 10 % de gastos de difícil justificación (máx. 3.000 €, nuevo desde la renta de 2026). Tu comunidad autónoma y otras deducciones pueden cambiarlo.</p>`};
   ['rR','rP','rT'].forEach(i=>$('#'+i).addEventListener('input',run));bindSeg('rh',v=>{s.hijos=+v;run()});bindSeg('rm',v=>{s.mitad=+v;run()});run();
 }
 
@@ -377,6 +378,7 @@ function emailsView(){
 const EVENTS=[
  ['2027-02-01','IVA y IRPF del 4.º trimestre 2026 + resumen anual','Modelos 303, 130 y 390. El 30 de enero cae en sábado, así que el plazo acaba el lunes 1 de febrero. Si lo domicilias, el plazo acaba unos días antes.'],
  ['2027-03-01','Modelo 347 (clientes y proveedores)','Solo si con algún cliente o proveedor pasaste de 3.005,06 € en 2026. El plazo es febrero; como el 28 cae en domingo, acaba el 1 de marzo.'],
+ ['2027-03-31','Último día para acogerte al IVA anual (opcional)','Solo si en 2026 facturaste 85.000 € o menos y quieres presentar el IVA una vez al año. Se hace con una declaración censal en marzo de 2027. Pendiente de que el Congreso convalide el Real Decreto-ley 43/2026.'],
  ['2027-04-20','IVA y IRPF del 1.er trimestre','Modelos 303 y 130 de enero, febrero y marzo. Si lo domicilias, el plazo acaba unos días antes.'],
  ['2027-06-30','Último día de la renta 2026','Declaración de la renta (modelo 100). La campaña empieza en abril. Si sale a pagar y lo domicilias, el plazo acaba unos días antes.'],
  ['2027-07-20','IVA y IRPF del 2.º trimestre','Modelos 303 y 130 de abril, mayo y junio.'],
@@ -397,13 +399,14 @@ function calView(){
 const GUIA=[
 ['🚀 Darte de alta',`<ul><li><b>Hacienda:</b> modelo 036 (alta, cambios y baja).</li><li><b>Seguridad Social (RETA):</b> por Importass. Puedes darte de alta hasta 60 días antes de empezar.</li><li><b>Tarifa plana:</b> 80 € al mes (88,64 € con el MEI) los primeros 12 meses. Otros 12 meses más si lo que ganas está por debajo del salario mínimo (lo tienes que pedir).</li></ul>`],
 ['💶 La cuota de autónomos',`<p>Pagas según lo que ganas de verdad: ingresos − gastos − 7 % de gastos genéricos, dividido entre 12. En 2026 va de <b>205,88 €</b> (menos de 670 € al mes) a <b>607,35 €</b> (más de 6.000 €). Al año siguiente la Seguridad Social regulariza: te devuelve o te cobra la diferencia. Puedes cambiar de tramo varias veces al año en Importass.</p><p>👉 Calcula la tuya en <a href="#calc">Calculadora → Mi cuota</a>.</p>`],
-['🧾 El IVA',`<ul><li>Tipos: <b>21 %</b> (general), <b>10 %</b> y <b>4 %</b> (algunos productos y servicios).</li><li>El IVA que cobras <b>no es tuyo</b>: lo apartas y lo pagas cada trimestre en el <b>modelo 303</b>.</li><li>Le restas el IVA de tus gastos de trabajo, siempre que tengas <b>factura a tu nombre con tu NIF</b> (con un ticket normal no vale).</li><li>Aunque no factures nada, el 303 se presenta igual.</li><li>En enero, además, el <b>390</b>: el resumen del año.</li></ul>`],
-['📊 El IRPF',`<ul><li><b>Modelo 130:</b> cada trimestre adelantas el 20 % de lo que llevas ganado en el año. Si el año anterior ganaste menos de 12.000 € netos, te restas hasta 100 € por trimestre.</li><li>Si al menos el 70 % de tus facturas llevan retención, no presentas el 130.</li><li><b>Retención:</b> si eres profesional y facturas a empresas o autónomos, restas un 15 % en la factura (7 % el año en que empiezas y los dos siguientes).</li><li>En la <b>renta</b> (abril–junio) se calcula lo que te toca de verdad según lo que ganas y tu familia, y te devuelven o pagas la diferencia.</li></ul>`],
+['🧾 El IVA',`<ul><li>Tipos: <b>21 %</b> (general), <b>10 %</b> y <b>4 %</b> (algunos productos y servicios).</li><li>El IVA que cobras <b>no es tuyo</b>: lo apartas y lo pagas cada trimestre en el <b>modelo 303</b>.</li><li>Le restas el IVA de tus gastos de trabajo, siempre que tengas <b>factura a tu nombre con tu NIF</b> (con un ticket normal no vale).</li><li>Aunque no factures nada, el 303 se presenta igual.</li><li>En enero, además, el <b>390</b>: el resumen del año.</li><li><b>Nuevo, IVA una vez al año (opcional, desde 2027):</b> si facturaste 85.000 € o menos el año anterior, puedes presentar una sola declaración de IVA en enero. Hacienda te cobra 3 pagos automáticos (20 de abril, julio y octubre), cada uno de un cuarto del IVA del año anterior. Para 2027 te acoges en <b>marzo de 2027</b> con una declaración censal; luego, en diciembre. Te quedas al menos 3 años. Si no te acoges, sigues con el 303 cada trimestre.</li></ul>`],
+['📊 El IRPF',`<ul><li><b>Modelo 130:</b> cada trimestre adelantas el 19 % de lo que llevas ganado en el año (era el 20 % hasta 2026; el 19 % es si facturas menos de 250.000 €). Si el año anterior ganaste menos de 12.000 € netos, te restas hasta 100 € por trimestre.</li><li>Si al menos el 70 % de tus facturas llevan retención, no presentas el 130.</li><li><b>Nuevo desde 2027:</b> si facturas menos de 85.000 € y en tu última renta te devolvieron al menos lo que adelantaste, tampoco tienes que presentar el 130.</li><li><b>Retención:</b> si eres profesional y facturas a empresas o autónomos, restas un 15 % en la factura (7 % el año en que empiezas y los dos siguientes).</li><li>En la <b>renta</b> (abril–junio) se calcula lo que te toca de verdad según lo que ganas y tu familia, y te devuelven o pagas la diferencia.</li></ul>`],
 ['📄 Facturas',`<ul><li>Datos obligatorios: número (seguidos, sin saltos), fecha, tus datos y los del cliente (nombre, NIF y dirección), descripción, base, tipo de IVA y cuota de IVA.</li><li><b>Factura simplificada</b> (tipo ticket): hasta 400 € (3.000 € en algunos sectores como hostelería o peluquerías).</li><li>Guárdalas <b>4 años</b> por Hacienda; para ir seguro, <b>6</b> (Código de Comercio).</li></ul><p>👉 Hazlas en <a href="#facturas">Facturas</a>: salen con todos los datos.</p>`],
 ['🛒 Gastos que te puedes desgravar',`<ul><li>Tienen que ser <b>para tu actividad</b>, con factura a tu nombre y mejor pagados con tarjeta o transferencia.</li><li><b>Trabajar desde casa:</b> el 30 % de los suministros (luz, agua, internet…) en la parte de la casa que usas para trabajar.</li><li><b>Comidas:</b> solo de trabajo, en restaurante y pagadas con tarjeta: hasta 26,67 € al día en España y 53,34 € en el extranjero.</li><li><b>Seguro médico:</b> hasta 500 € al año por persona (tú, tu pareja e hijos menores de 25 que vivan contigo).</li><li><b>Móvil, ordenador, coche:</b> si los usas también para lo personal, Hacienda puede no aceptarlos enteros. En el coche, el IVA se presume al 50 %.</li></ul>`],
 ['💸 Cobrar sin líos',`<ul><li><b>Efectivo:</b> si uno de los dos es autónomo o empresa, como mucho <b>1.000 €</b>, aunque haya factura. Si no, multa del 25 % para los dos.</li><li><b>Plazo de pago:</b> 30 días si no se pacta otro (máx. 60 entre empresas). Si se retrasan: intereses de demora y 40 € por costes de cobro (Ley 3/2004).</li><li><b>Bizum:</b> los bancos informan a Hacienda de los cobros de autónomos y empresas. Si cobras por tu trabajo, va con factura.</li></ul><p>👉 Mensajes listos en <a href="#emails">Cobrar</a>.</p>`],
 ['⏰ Si se te pasa un plazo',`<ul><li>Si lo presentas tú antes de que te avise Hacienda: <b>recargo</b> del 1 % + 1 % por cada mes completo de retraso. Más de 12 meses: 15 % + intereses.</li><li>Si pagas todo en plazo y sin aplazar, el recargo baja un 25 %.</li><li>Si Hacienda te pilla primero: <b>multa</b>, normalmente desde el 50 %.</li><li>Si no te tocaba pagar nada y lo presentas tarde sin aviso: multa de unos 100 €.</li></ul><p>👉 Que no te pase: <a href="#calendario">Calendario</a> con avisos.</p>`],
-['🖥️ Verifactu',`<p>Es el sistema de facturación con programas homologados que obliga Hacienda. Lo han aplazado varias veces; ahora mismo <b>no es obligatorio</b> para autónomos. Cuando lo sea, te avisaremos y actualizaremos el kit.</p>`]];
+['🆕 Novedades de noviembre de 2026',`<p>El <b>Real Decreto-ley 43/2026</b> (BOE del 25 de noviembre de 2026) trae estos cambios:</p><ul><li><b>Gastos de difícil justificación:</b> suben al 10 %, con un máximo de 3.000 € (antes 5 % y 2.000 €). Ya para la renta de 2026.</li><li><b>Modelo 130:</b> desde 2027 adelantas el 19 % (antes 20 %) si facturas menos de 250.000 €, y te puedes librar de presentarlo si facturas menos de 85.000 € y en la renta te devolvieron al menos lo adelantado.</li><li><b>IVA una vez al año</b> (opcional, desde 2027) si facturaste 85.000 € o menos: mira la sección del IVA.</li><li><b>Verifactu</b> aplazado al 6 de octubre de 2028.</li></ul><p>⚠️ Está en vigor, pero el Congreso todavía tiene que convalidarlo. Si no lo hace, estas medidas dejan de aplicarse. Si cambia, actualizaremos el kit.</p>`],
+['🖥️ Verifactu',`<p>Es el sistema de facturación con programas homologados que obliga Hacienda. Lo han vuelto a aplazar: los autónomos tendrán que usarlo desde el <b>6 de octubre de 2028</b>. Hasta entonces <b>no es obligatorio</b>. Cuando llegue, te avisaremos y actualizaremos el kit.</p>`]];
 function guiaView(){app.innerHTML=head('📘 Guía fácil')+`<p class="lead">Lo que tienes que saber, sin palabras raras. Toca cada apartado.</p>`+GUIA.map(g=>`<details class="g"><summary>${g[0]}</summary><div class="in">${g[1]}</div></details>`).join('')+`<p class="note">Información general actualizada a noviembre de 2026. Cada caso es distinto: ante dudas importantes, consulta con un gestor.</p>`}
 
 /* ============ router ============ */
