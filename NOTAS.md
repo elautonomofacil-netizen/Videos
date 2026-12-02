@@ -49,3 +49,4 @@
 - REGLA (2 dic, Cyn): TODOS los vídeos con cambios de escena tipo historia (como los ejemplos virales): el personaje pasa por escenarios distintos cada 1–3 frases; nunca una sola pantalla fija.
 - 2 dic: Cyn aprueba la marca nueva (MARCA.md). Todo a partir de ahora en ese estilo. c14 cambiado a versión pro. Jue 3: Cyn cambia foto de perfil, destacados y revisamos web.
 - 2 dic: app del kit y calculadora pasadas a la marca nueva (crema/tinta/verde, DM Serif + Inter, iconos SVG, iconos de app AF.). Lógica, hash y kitAF_ sin tocar.
+- 2 dic: 3 historias IG (calc, kit, plazos) programadas jue 3 dic 16:00/02/04 para destacados. Capturas img/ actualizadas con la marca nueva (ojo: con la regla nueva, el ejemplo de 2.000 €/mes da 1.375 € tuyos, no 1.356). Pendiente mañana: Cyn foto de perfil, destacados; yo: portada/miniatura/texto Gumroad nuevos, portadas de vídeo con marca.
