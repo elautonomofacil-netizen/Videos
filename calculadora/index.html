@@ -8,7 +8,9 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
-<meta name="theme-color" content="#ffd23f">
+<meta name="theme-color" content="#0F1733">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="¿Es TUYO?">
 <style>
@@ -44,6 +46,25 @@ details{margin-top:16px;border-top:2px dashed var(--line);padding-top:12px}
 summary{font-weight:800;cursor:pointer}
 select{appearance:auto}
 .foot{font-size:12px;color:var(--muted);text-align:center;margin-top:18px}
+
+/* ===== Marca 2026-12 ===== */
+:root{--bg:#FAF6EE;--ink:#0F1733;--muted:#5B6380;--card:#fff;--yel:#DDF1E6;--pink:#1E8E5A;--green:#1E8E5A;--red:#C8443A;--line:#EFE7D8;--acc:#1E8E5A}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:40px;letter-spacing:0}
+h1 span{background:none;color:var(--acc);font-style:italic;padding:0}
+.brand{display:flex;align-items:center;gap:8px;letter-spacing:1.5px}
+.brand:before{content:"AF";width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--bg);font-family:"DM Serif Display";font-size:15px;letter-spacing:0;display:inline-flex;align-items:center;justify-content:center;box-shadow:3px 3px 0 -1px var(--acc)}
+.card{border:1px solid var(--line);box-shadow:0 6px 20px rgba(15,23,51,.06);border-radius:20px}
+input,select{border:1px solid #E2D8C6;background:#fff}
+input:focus,select:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(30,142,90,.15)}
+.seg button{border:1px solid var(--line)}
+.seg button.on{background:var(--ink);border-color:var(--ink)}
+.line{border-bottom:1px solid var(--line)}
+.big{background:var(--ink);color:var(--bg)}
+.big small,.big em{color:#C9CEE3}
+.cta{border:none;box-shadow:none;border-radius:999px;background:var(--acc)}
+details{border-top:1px solid var(--line)}
+.big strong{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:46px;color:#5FD39A;letter-spacing:0}
 </style>
 </head>
 <body>
@@ -119,7 +140,7 @@ select{appearance:auto}
     <p class="note">Estimación orientativa con la escala general del IRPF, el mínimo personal y familiar y un 10 % de gastos de difícil justificación (máx. 3.000 €, nuevo desde la renta de 2026). Tu comunidad autónoma y otras deducciones pueden cambiarlo un poco. Los gastos se calculan con IVA del 21 %.</p>
   </div>
 
-  <div class="card" style="background:#fff3c4">
+  <div class="card" style="background:#DDF1E6">
     <b>📱 Tenla siempre a mano, como una app</b>
     <p class="note" style="color:var(--ink)"><b>iPhone:</b> en Safari, pulsa Compartir (el cuadrado con la flecha) → «Añadir a pantalla de inicio».<br><b>Android:</b> en Chrome, pulsa los tres puntos → «Añadir a pantalla de inicio».</p>
   </div>
