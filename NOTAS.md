@@ -65,3 +65,4 @@
 - REGLA (3 dic, Cyn): portadas VARIADAS, no siempre la misma plantilla con distinto título («demasiado perfecto»). Misma marca (colores/letra) pero diseños distintos: cifra gigante, móvil con la app, fotograma del propio vídeo con franja de título, pregunta en burbuja, comparación partida, personaje… Cyn NO va a cambiar portadas antiguas a mano.
 
 - 3 dic: A Cyn le gustan las portadas2 (variadas pero centradas en el sujeto principal del vídeo). Seguir esta línea: estilo distinto cada vez, mismo foco claro en el tema.
+- 3 dic: Workflow "Después de comprar" listo pero Gumroad no deja publicar emails hasta 100 $ en ventas (~6-7 ventas). Recordar a Cyn publicarlo al llegar. Review reminders: ON. Gifting ON -> preparar contenido "regala el kit esta Navidad" la semana del 7 dic.
