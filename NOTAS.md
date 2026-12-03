@@ -61,3 +61,4 @@
 - Datos por red (Cyn, 3 dic): YouTube: tiza Marcos 544 visualizaciones vs vídeos de la app 6 y 50 → en YouTube historias sí, demos de app no. Facebook: carrusel c14 216 vs tiza 1 → en FB funcionan carruseles limpios. Plan: demos de app fuera de YouTube; más carruseles en FB/IG.
 - Ejemplos 19-21: ej21 (myisoos) estilo ideal para nosotros: fondo oscuro cálido, serif cursiva en palabra clave, tarjetas UI con cifras (dashboards). ej19 monigotes de línea blancos sobre negro. ej20 personajes 3D (no).
 - Historias IG: las 3 publicadas. Cyn hará destacados.
+- 3 dic: vídeo Laura (estilo luces/minimal glow, voz narrador) programado SÁB 5 dic 18:00 (prueba de fin de semana: con voces diarias hacen falta más huecos). Próximo hueco libre: jue 10 dic.
