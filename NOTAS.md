@@ -56,3 +56,8 @@
 - 2 dic: ejemplos 17-18 (haciaelf, un1porcientoaldia): estilo «minimal glow»: fondo casi negro, figuritas blancas redondas (pictogramas) con brillo, focos de luz, iconos de línea (coche, globo, móvil), UN color de acento (morado/dorado), texto arriba palabra a palabra con palabra de acento, escena nueva cada frase. Muy factible → propuesta: estilo de vídeo de la casa = minimal glow en azul marino + verde de la marca.
 - REGLA (2 dic, Cyn): vídeos VARIADOS. Rotar estilos con la marca: minimal glow, tiza, escenas planas (Nuria vs Tú), diálogo de personajes (YouTube), grabación de la app. No repetir el mismo estilo dos días seguidos.
 - 3 dic: test A y cronómetro rehechos con la app nueva y overlays en la marca (TUYO 1.375 €; crono con 130 al 20 % = 4T 2026). Portadas puestas. Gumroad: portadas/miniaturas nuevas en gumroad/ + textos para Cyn.
+- 3 dic: TikTok no puede pasar a empresa (pide documentos) → TRUCO: todos los vídeos llevan la PORTADA como primer fotograma (0,1 s, scratchpad/prepend.sh) + videoThumbnailUrl. Aplicado a jue 3, vie 4, lun 7, mar 8, mié 9.
+- REGLA (3 dic, Cyn): carruseles también en INSTAGRAM como carrusel de fotos de verdad (1080x1350, 4:5). c14 programado IG hoy 20:30.
+- Datos por red (Cyn, 3 dic): YouTube: tiza Marcos 544 visualizaciones vs vídeos de la app 6 y 50 → en YouTube historias sí, demos de app no. Facebook: carrusel c14 216 vs tiza 1 → en FB funcionan carruseles limpios. Plan: demos de app fuera de YouTube; más carruseles en FB/IG.
+- Ejemplos 19-21: ej21 (myisoos) estilo ideal para nosotros: fondo oscuro cálido, serif cursiva en palabra clave, tarjetas UI con cifras (dashboards). ej19 monigotes de línea blancos sobre negro. ej20 personajes 3D (no).
+- Historias IG: las 3 publicadas. Cyn hará destacados.
