@@ -63,3 +63,5 @@
 - Historias IG: las 3 publicadas. Cyn hará destacados.
 - 3 dic: vídeo Laura (estilo luces/minimal glow, voz narrador) programado SÁB 5 dic 18:00 (prueba de fin de semana: con voces diarias hacen falta más huecos). Próximo hueco libre: jue 10 dic.
 - REGLA (3 dic, Cyn): portadas VARIADAS, no siempre la misma plantilla con distinto título («demasiado perfecto»). Misma marca (colores/letra) pero diseños distintos: cifra gigante, móvil con la app, fotograma del propio vídeo con franja de título, pregunta en burbuja, comparación partida, personaje… Cyn NO va a cambiar portadas antiguas a mano.
+
+- 3 dic: A Cyn le gustan las portadas2 (variadas pero centradas en el sujeto principal del vídeo). Seguir esta línea: estilo distinto cada vez, mismo foco claro en el tema.
