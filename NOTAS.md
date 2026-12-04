@@ -66,3 +66,4 @@
 
 - 3 dic: A Cyn le gustan las portadas2 (variadas pero centradas en el sujeto principal del vídeo). Seguir esta línea: estilo distinto cada vez, mismo foco claro en el tema.
 - 3 dic: Workflow "Después de comprar" listo pero Gumroad no deja publicar emails hasta 100 $ en ventas (~6-7 ventas). Recordar a Cyn publicarlo al llegar. Review reminders: ON. Gifting ON -> preparar contenido "regala el kit esta Navidad" la semana del 7 dic.
+- 4 dic: REGLA voces: en diálogos, dar SIEMPRE un bloque de texto por personaje (uno para Nuria, otro para Don Hacienda…), sin nombres dentro, líneas numeradas en orden. Cyn graba cada personaje en un audio aparte.
