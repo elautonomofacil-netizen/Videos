@@ -88,3 +88,4 @@
 - Programado: dom 6 Camino 13:00 (TK+IG manual) + Don Hacienda 18:00; lun 7 v17; mar 8 crono; mié 9 Pablo; jue 10 caja; vie 11 carrusel enero; sáb 12 carrusel cesta; dom 13 tiza; historias lun-sáb 20:30.
 - 6 dic: REGLA DIÁLOGOS: separar frases SOLO por silencios reales (medidos), nunca por tiempos de whisper (en voces rápidas se desfasa 0,3-0,5 s y corta). Sin silenceremove. Comprobar siempre con transcripción del audio final antes de subir.
 - 6 dic: primer comentario (@Enmetalico) respondido con texto + VÍDEO DE RESPUESTA (Laura, cuentas 1.210 → 620). Formato nuevo a vigilar en la revisión: si funciona, responder con vídeo a cada comentario con pregunta/opinión.
+- 6 dic: Cyn vio el logo de Laura cortado arriba a la izquierda: el zoom de cam.sh (3-5 %) recortaba bordes. Nuevo tools/cam.sh: zoom 1,00-1,02 sin balanceo (máx. 11 px por lado). REGLA de diseño: dejar 40 px de margen seguro en todos los bordes (logo, etiquetas, cifras).
