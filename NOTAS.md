@@ -78,3 +78,11 @@
 - 5 dic: Cyn: la música sintetizada del motivador "es una mierda". Solución: FB+YT llevan música cinemática nueva (piano+cuerdas+taikos con reverb); IG+TikTok van con versión SIN música y publicación MANUAL (autoPublish false) para que Cyn ponga un sonido de tendencia desde la app. El catálogo de audio de IG vía Metricool es música libre genérica (no canciones famosas). Mejorar los motivadores cada semana.
 - PENDIENTE dom 6 dic: cuando Cyn pregunte "qué hay que hacer hoy", RECORDARLE subir a mano el vídeo motivador "El camino" en TikTok e Instagram a las 13:00 (notificación de Metricool → añadir sonido de moda → publicar).
 - 5 dic: Cyn quiere historias de vez en cuando para ir llenando DESTACADOS (Plazos, Kit, Calculadora). Tanda 1 (historias/dic/hist_0-5) programada como IG STORY lun 7-sáb 12 a las 20:30. Hacer una tanda nueva cada semana y avisar a Cyn de a qué destacado va cada una.
+
+## Revisión semanal — dom 6 dic 2026
+- TikTok seguidores: 35 (24 nov) → 39 (2 dic) → 42 (4 dic). Lento pero sube.
+- TikTok top semana: carrusel "factura de 2022" 828 visual. (el mejor), efectivo 660, Marcos 536 (13 likes, el que más engancha), Laura/Kit-app 445, carrusel kit 429, Nuria vs Tú 353, Laura 88 (1 día).
+- Instagram reels: Nuria vs Tú 155 vistas, Marcos 100, Laura 66. SKIP RATE 42-58 % (la mitad se va en 3 s) → confirma el fallo de vídeos quietos al inicio (ya corregido con cámara en movimiento).
+- Qué funciona: CARRUSELES útiles/guardables en TikTok (los 3 mejores de 2 semanas son carruseles o historias con personaje), historias con personaje y cifra concreta.
+- Cambios esta semana: cámara siempre en movimiento + gancho en el 1.er segundo; guiones de TÚ con final en bucle; monigote protagonista; 1 motivador/semana; vie+sáb carruseles guardables con fuentes (enero 2027 y cesta de Navidad); historias diarias para destacados.
+- Programado: dom 6 Camino 13:00 (TK+IG manual) + Don Hacienda 18:00; lun 7 v17; mar 8 crono; mié 9 Pablo; jue 10 caja; vie 11 carrusel enero; sáb 12 carrusel cesta; dom 13 tiza; historias lun-sáb 20:30.
