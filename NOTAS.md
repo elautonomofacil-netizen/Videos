@@ -86,3 +86,4 @@
 - Qué funciona: CARRUSELES útiles/guardables en TikTok (los 3 mejores de 2 semanas son carruseles o historias con personaje), historias con personaje y cifra concreta.
 - Cambios esta semana: cámara siempre en movimiento + gancho en el 1.er segundo; guiones de TÚ con final en bucle; monigote protagonista; 1 motivador/semana; vie+sáb carruseles guardables con fuentes (enero 2027 y cesta de Navidad); historias diarias para destacados.
 - Programado: dom 6 Camino 13:00 (TK+IG manual) + Don Hacienda 18:00; lun 7 v17; mar 8 crono; mié 9 Pablo; jue 10 caja; vie 11 carrusel enero; sáb 12 carrusel cesta; dom 13 tiza; historias lun-sáb 20:30.
+- 6 dic: REGLA DIÁLOGOS: separar frases SOLO por silencios reales (medidos), nunca por tiempos de whisper (en voces rápidas se desfasa 0,3-0,5 s y corta). Sin silenceremove. Comprobar siempre con transcripción del audio final antes de subir.
