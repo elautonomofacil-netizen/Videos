@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:transparent;font-family:Inter,sans-serif}
+.w{position:absolute;left:60px;right:60px;top:560px;text-align:center}
+.b{display:inline-block;background:#0B0E1A;color:#fff;font-weight:900;font-size:92px;line-height:1.05;text-transform:uppercase;padding:34px 40px;border-radius:30px;letter-spacing:-1px;box-shadow:0 30px 70px rgba(0,0,0,.45);transform:rotate(-2deg)}
+.b em{font-style:normal;color:#FFD25A}
+.s{margin-top:26px;display:inline-block;background:#E5484D;color:#fff;font-weight:900;font-size:40px;padding:14px 26px;border-radius:999px;transform:rotate(2deg)}
+</style></head><body><div class="w"><div class="b" id="b"></div><br><div class="s" id="s"></div></div>
+<script>const q=new URLSearchParams(location.search);document.getElementById('b').innerHTML=q.get('t');const s=q.get('s');if(s)document.getElementById('s').textContent=s;else document.getElementById('s').style.display='none';</script></body></html>
