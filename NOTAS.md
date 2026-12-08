@@ -107,3 +107,9 @@
 4. "Imprudente vs millonario" (88 s, HORIZONTAL 16:9, neón): dos monigotes lado a lado, capítulos numerados (01 Primer sueldo, 02 Primer antojo…) con barra de progreso abajo, desenlace años después. CTA "guarda este vídeo".
 Patrones comunes: A vs B con el mismo punto de partida; capítulos/numeración visibles; números concretos; respuesta o desenlace al final; monigote minimalista.
 Ideas: "Dos autónomos, mismo primer año" (capítulos: primera factura, IVA del trimestre, la renta, carta de Hacienda); "3 errores que te cuestan 1.000 € — el tercero lo hace casi todo el mundo".
+
+## 8 dic: datos y decisión
+- YouTube: "El IVA va por la fecha de la factura" (Nuria vs Don Hacienda, "Error.") 1K; 31 dic 312; crono sin voz 6 → fracaso en todas las redes.
+- Regla: NADA de vídeos sin voz salvo el motivador del domingo. Prioridad al formato diálogo Nuria vs Don Hacienda con conflicto + Lucas/Marta.
+- Modelos de negocio vistos: (1) PDF con IA + upsell 49 € (aplicable: añadir upsell en Gumroad cuando haya ventas); (2) dropshipping AliExpress: descartado (anuncios, devoluciones, saturado, menor de edad).
+- ManyChat activo (Comenta KIT/CALCULADORA/ENLACE) en la última publi de IG; plan gratis = 1 publicación → moverlo cada semana.
