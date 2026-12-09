@@ -117,3 +117,4 @@ Ideas: "Dos autónomos, mismo primer año" (capítulos: primera factura, IVA del
 ## 9 dic: ejemplo viral Viktor Racks (autónomo 5.000 €/mes en 8 países, ~55K likes)
 Mapa oscuro + bandera + fajo de billetes 3D que crece/encoge + cifra grande arriba; voz muy rápida, un país cada ~3 s; datos concretos; cierre "¿Y a ti en qué país te gustaría vivir?" (comentarios). Cuenta: 25 publicaciones, 20,9K seguidores → pocos vídeos muy trabajados > muchos flojos. Tema amplio (dinero, comparar) atrae a más gente que solo trámites.
 Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad" (mapa de España + fajos; cuota cero en algunas). Verificar datos 2027 antes de guion.
+- Regla (9 dic): las historias van como FOTO (jpg), no como vídeo. Historias de jue 10, vie 11 y sáb 12 cambiadas a hist_1/3/4.jpg.
