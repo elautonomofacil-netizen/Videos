@@ -113,3 +113,7 @@ Ideas: "Dos autónomos, mismo primer año" (capítulos: primera factura, IVA del
 - Regla: NADA de vídeos sin voz salvo el motivador del domingo. Prioridad al formato diálogo Nuria vs Don Hacienda con conflicto + Lucas/Marta.
 - Modelos de negocio vistos: (1) PDF con IA + upsell 49 € (aplicable: añadir upsell en Gumroad cuando haya ventas); (2) dropshipping AliExpress: descartado (anuncios, devoluciones, saturado, menor de edad).
 - ManyChat activo (Comenta KIT/CALCULADORA/ENLACE) en la última publi de IG; plan gratis = 1 publicación → moverlo cada semana.
+
+## 9 dic: ejemplo viral Viktor Racks (autónomo 5.000 €/mes en 8 países, ~55K likes)
+Mapa oscuro + bandera + fajo de billetes 3D que crece/encoge + cifra grande arriba; voz muy rápida, un país cada ~3 s; datos concretos; cierre "¿Y a ti en qué país te gustaría vivir?" (comentarios). Cuenta: 25 publicaciones, 20,9K seguidores → pocos vídeos muy trabajados > muchos flojos. Tema amplio (dinero, comparar) atrae a más gente que solo trámites.
+Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad" (mapa de España + fajos; cuota cero en algunas). Verificar datos 2027 antes de guion.
