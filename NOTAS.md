@@ -118,3 +118,11 @@ Ideas: "Dos autónomos, mismo primer año" (capítulos: primera factura, IVA del
 Mapa oscuro + bandera + fajo de billetes 3D que crece/encoge + cifra grande arriba; voz muy rápida, un país cada ~3 s; datos concretos; cierre "¿Y a ti en qué país te gustaría vivir?" (comentarios). Cuenta: 25 publicaciones, 20,9K seguidores → pocos vídeos muy trabajados > muchos flojos. Tema amplio (dinero, comparar) atrae a más gente que solo trámites.
 Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad" (mapa de España + fajos; cuota cero en algunas). Verificar datos 2027 antes de guion.
 - Regla (9 dic): las historias van como FOTO (jpg), no como vídeo. Historias de jue 10, vie 11 y sáb 12 cambiadas a hist_1/3/4.jpg.
+
+## 9 dic noche: decisiones
+- METRICOOL FREE = 20 publicaciones/mes contando cada red → agotado; nada sale hasta el 1 ene. Subidas a mano (o Meta Business Suite/YouTube Studio/TikTok Studio, pendiente decidir).
+- Motivador dom 20: estilo "escalera" (Disciplina vs Obsesión) con monigote: el que factura a lo loco vs el que aparta cada mes.
+- Carrusel tipo "familia + app" pero con Marta (personaje), nunca como persona real.
+- Historias variadas (encuesta, quiz, cuenta atrás 30 ene, caja de preguntas) + sorteo de Navidad de 3 kits (código Gumroad 100 %).
+- vidIQ generate_video disponible (gasta créditos): revisar saldo.
+- Voz pendiente: "¿Cuela la cena de Navidad?" (Nuria/DH) para lun 21.
