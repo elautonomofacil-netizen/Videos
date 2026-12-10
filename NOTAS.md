@@ -134,3 +134,4 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - REGLA: cada domingo, buscar herramientas gratis y tendencias nuevas (IA vídeo/imagen/voz, formatos virales) y proponerlas a Cyn sin esperar a que él las encuentre.
 - Cuenta del tío (Magic List) — formatos a copiar: (1) sketch IA de humor con "la próxima vez" + remate final (ep. 2 Javi y Laura: "¿Has apartado el IVA?" / "Lo llevo todo en la cabeza" → carta → la próxima vez con el Kit → chiste); (2) tutorial con persona real/manos IA + pasos con subtítulo + pantalla de la app al final; (3) historias tipo tutorial: 5 fotos seguidas con móvil grande y pegatina de enlace "LO QUIERO".
 - Prompts IA: NUNCA "estilo Nike"; siempre "plain clothes, no logos".
+- Motivador IA realista (Nadie ve) se publica dom 13 como prueba; si no funciona, los motivadores vuelven a ser de MONIGOTES/escaleras (preferencia de Cyn). Miniserie IA (Javi y Laura) sí le encanta: seguir.
