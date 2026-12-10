@@ -126,3 +126,9 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - Historias variadas (encuesta, quiz, cuenta atrás 30 ene, caja de preguntas) + sorteo de Navidad de 3 kits (código Gumroad 100 %).
 - vidIQ generate_video disponible (gasta créditos): revisar saldo.
 - Voz pendiente: "¿Cuela la cena de Navidad?" (Nuria/DH) para lun 21.
+
+## 10 dic: IA de vídeo gratis (TAAFT)
+- theresanaiforthat.com/@taaft/video-generator — cuenta de Cyn (Roy Roy, Google). 100 vídeos/día, 8 s, 480x864 vertical, audio y diálogo en español con labios sincronizados (Enhance prompt APAGADO). Cola variable (3–30 min), un vídeo a la vez.
+- Caras constantes: subir como referencia un fotograma de la escena anterior (<Image 1>).
+- Miniserie "Javi y Laura" (Javi: 35, barba corta, sudadera gris; Laura: 33, coleta, jersey mostaza; cocina de noche). Pantalla del móvil = capturas reales del Kit (img/), nunca enlace ni código.
+- REGLA: cada domingo, buscar herramientas gratis y tendencias nuevas (IA vídeo/imagen/voz, formatos virales) y proponerlas a Cyn sin esperar a que él las encuentre.
