@@ -139,3 +139,8 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - Miniserie ep2: añadir rótulos "Enero" (carta) y "3 meses después" (remate) — Cyn lo vio algo confuso.
 - Segunda cuenta propuesta: frutinovelas estilo Pixar, sobre todo YouTube Shorts (monetizable con AdSense de un padre), prueba 2 semanas.
 - 11 dic mañana: ep2 con rótulos hecho; motivador escalera monigote (motivacion/Motivador_Escalera_monigote.mp4) para dom 20; frutinovela piloto: Rosa (manzana), Bruno (plátano, gafas+chupa), Fresita (fresa). Escenas 1-2 hechas (fruta/), escena 3 (mano se lleva a Bruno) lanzada ~09:40 en TAAFT; el ordenador se durmió → recogerla de "Your recent videos". En prompts de frutas poner "ALL characters are fruits, NO humans".
+
+## 12 dic: organización definitiva
+- CUENTA 1 (El Autónomo Fácil): todo lo que hable de autónomos/Hacienda, en cualquier estilo: dibujos de siempre (mejorando formato), carruseles, IA con personas reales (Javi y Laura, Dani, gemelos Kit sí/Kit no), motivador domingos, peli Grapa (prueba).
+- CUENTA 2 (entretenimiento, sin autónomos): frutinovelas (personas con cabeza de fruta, culebrón exagerado, 80-120 s, 15-25 planos, 1 palabra de subtítulo, "¿Parte 2?") y minipelículas Pixar. Crear el sáb 12 (recordatorio 12:30).
+- REGLA de flujo: cuando Cyn pregunte "¿qué hay que hacer hoy?" → solo la LISTA (subir vídeo X, historia Y, voz Z). Los archivos + descripción + título se mandan SOLO cuando diga "voy a subir los vídeos de hoy".
