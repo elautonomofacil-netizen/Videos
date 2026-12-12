@@ -149,3 +149,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - gemelos/Gemelos_Kit_si_Kit_no.mp4 (51 s, cuenta 1, personas reales). Fuente work/gem, build asm/build.py.
 - cuenta2/Frutinovela_Pina_cap1.mp4 (44 s, cuenta 2). Humanos con cabeza de fruta, culebrón, final ¿Parte 2?. Fuente work/fruta2 (ref_f.jpg = referencia de caras). Cap. 2 pendiente: Piña rechaza a Mango / Fresa trama venganza.
 - En curso: Pixar cuenta 1 «Álex: nadie creía que vendería → vende el Kit por primera vez» (work/pixar2).
+- 12 dic (feedback Cyn): gemelos, frutinovela cap1/cap2 y Pixar Álex se suben tal cual. MEJORAS para próximos:
+  * FRUTINOVELA = estilo DIBUJO 3D PIXAR (no hiperrealista), cara integrada en la fruta, jerga (mexicana), diálogo constante, 80-120 s, muchas escenas con fundidos, 1 palabra de subtítulo, final con MÁS intriga ("continuará en el próximo capítulo"). Entregar con voces y SIN música (Cyn pone el sonido famoso en TikTok).
+  * Gemelos versión frutinovela pendiente (en estilo Pixar-fruta).
+  * Pixar: el protagonista debe parecerse un poco a Cyn (pedida foto). Próximo Pixar "no vendes" ambientado en el colegio.
