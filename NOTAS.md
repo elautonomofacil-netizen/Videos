@@ -154,3 +154,6 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
   * Gemelos versión frutinovela pendiente (en estilo Pixar-fruta).
   * Pixar: el protagonista debe parecerse un poco a Cyn (pedida foto). Próximo Pixar "no vendes" ambientado en el colegio.
 - 12 dic 12:47: CUENTA 2 creada → nombre "Fruti Novelas TV" en TikTok, YouTube e Instagram; usuario casi siempre @tutifrutinovelas.tv (varía un poco por red). Cuentas normales (TikTok no business). Sin Facebook. Sin ManyChat.
+- REGLA (12 dic 12:50): cada día "¿qué hay que hacer hoy?" → 1 vídeo para cuenta 1 (Kit) + 1 vídeo para cuenta 2 (Fruti Novelas TV, frutinovelas y miniseries Pixar), con descripción, cuenta, título YT e historias.
+- Sáb 12 subido: Javi y Laura ep1 (C1) + historia encuesta IVA (destacado Plazos; pendiente historia-respuesta dom 13: cuánto apartar = 21 % de la base facturada) + Frutinovela Piña cap1 (C2).
+- Siguientes C2: Piña cap2 (dom 13), luego Pixar Álex?? NO: Álex es C1 (vende el Kit). C2 cola: Piña cap2.
