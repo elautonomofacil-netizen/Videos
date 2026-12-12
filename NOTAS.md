@@ -144,3 +144,8 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - CUENTA 1 (El Autónomo Fácil): todo lo que hable de autónomos/Hacienda, en cualquier estilo: dibujos de siempre (mejorando formato), carruseles, IA con personas reales (Javi y Laura, Dani, gemelos Kit sí/Kit no), motivador domingos, peli Grapa (prueba).
 - CUENTA 2 (entretenimiento, sin autónomos): frutinovelas (personas con cabeza de fruta, culebrón exagerado, 80-120 s, 15-25 planos, 1 palabra de subtítulo, "¿Parte 2?") y minipelículas Pixar. Crear el sáb 12 (recordatorio 12:30).
 - REGLA de flujo: cuando Cyn pregunte "¿qué hay que hacer hoy?" → solo la LISTA (subir vídeo X, historia Y, voz Z). Los archivos + descripción + título se mandan SOLO cuando diga "voy a subir los vídeos de hoy".
+
+## Noche 12 dic — vídeos nuevos
+- gemelos/Gemelos_Kit_si_Kit_no.mp4 (51 s, cuenta 1, personas reales). Fuente work/gem, build asm/build.py.
+- cuenta2/Frutinovela_Pina_cap1.mp4 (44 s, cuenta 2). Humanos con cabeza de fruta, culebrón, final ¿Parte 2?. Fuente work/fruta2 (ref_f.jpg = referencia de caras). Cap. 2 pendiente: Piña rechaza a Mango / Fresa trama venganza.
+- En curso: Pixar cuenta 1 «Álex: nadie creía que vendería → vende el Kit por primera vez» (work/pixar2).
