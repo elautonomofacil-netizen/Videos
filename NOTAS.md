@@ -153,3 +153,4 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
   * FRUTINOVELA = estilo DIBUJO 3D PIXAR (no hiperrealista), cara integrada en la fruta, jerga (mexicana), diálogo constante, 80-120 s, muchas escenas con fundidos, 1 palabra de subtítulo, final con MÁS intriga ("continuará en el próximo capítulo"). Entregar con voces y SIN música (Cyn pone el sonido famoso en TikTok).
   * Gemelos versión frutinovela pendiente (en estilo Pixar-fruta).
   * Pixar: el protagonista debe parecerse un poco a Cyn (pedida foto). Próximo Pixar "no vendes" ambientado en el colegio.
+- 12 dic 12:47: CUENTA 2 creada → nombre "Fruti Novelas TV" en TikTok, YouTube e Instagram; usuario casi siempre @tutifrutinovelas.tv (varía un poco por red). Cuentas normales (TikTok no business). Sin Facebook. Sin ManyChat.
