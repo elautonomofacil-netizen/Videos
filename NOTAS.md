@@ -181,3 +181,4 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - Historias semana (historias/dic2/): IVA respuesta (Plazos, dom 13), Plazos enero 1 feb (Plazos), Calculadora (Calculadora, pegatina enlace), Kit enero sin sustos (Kit, pegatina enlace). En historias NO poner «comenta KIT» (no se puede comentar) → «toca el enlace».
 - Motivador: «Nadie ve» hoy dom 13; dom 20 «El árbol» o «Tienda» (monigote).
 - Herramienta propuesta: vidIQ ya está conectado → buscar sonidos de tendencia de TikTok y vídeos «outlier» del nicho para copiar formatos.
+- 13 dic: monigote/Monigote_Wallapop_Hacienda.mp4 (38 s, cuenta 1, serie «¿Hacienda se entera?», Stickman Animator + narrador, sin voz de Cyn). Fuente work/wallapop. Ojo: el narrador pronuncia KIT deletreado («ka-i-te»); en el próximo escribir «Comenta la palabra kit» o «Comenta KIT (kit)».
