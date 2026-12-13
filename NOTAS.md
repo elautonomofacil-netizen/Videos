@@ -19,6 +19,7 @@
 | 27 oct–4 nov | 7 | ~757 | 1–10 | 19 → 33 |
 | 6–20 nov | 6 | ~700 | 1–7 | 34 → 35 |
 | 21–28 nov | 5 | vídeos ~650 · carruseles ~190 | 0–5 | 35 → 35 |
+| 6–10 dic | 7 | ~387 (caja 966, crono 624, Pablo 603) | 0–11 | 42 → 48 |
 - Calculadora gratis: web https://elautonomofacil-netizen.github.io/Videos/calculadora/ · Gumroad gratis https://elautonomofacil.gumroad.com/l/jqhpuh · instalable como app. Promocionarla en todos los CTA ("calculadora gratis en mi perfil").
 - App del kit: https://elautonomofacil-netizen.github.io/Videos/kit/ (el código de acceso solo va en el Content de Gumroad, nunca en este repo público). Calendario: kit/calendario.ics.
 - REGLA: nunca enseñar en vídeos/carruseles/imágenes el enlace de la app del kit ni el código (recortar barra de Safari y pantalla del código).
@@ -169,3 +170,14 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - Diálogos en TAAFT: sintaxis oficial '(S1) says: <d>[Spanish] frase</d>' (una o dos frases por clip de 8 s, Enhance OFF) → menos galimatías. Usar siempre. Montaje nuevo: /home/claude/work/montaje.py (subplanos 1.7 s con zoom, subtítulo amarillo minúscula abajo). Hecho: cuenta2/Pixar_La_bici_roja.mp4.
 - 13 dic noche: hechos Motivador_Monigote_Tienda (motivacion/, para dom 20), Frutinovela_Platano_cap1 (cuenta2/, Vegetable Drama tool: estilo bueno, pero primera mitad de cada clip suele traer galimatías → usar 2ª mitad). En curso Don Higo cap 2 (work/higo2).
 - 13 dic madrugada: hechos Frutinovela_Don_Higo_cap2 y Frutinovela_Platano_cap2 (cuenta2/). En curso motivador 'El árbol' (work/arbol).
+
+## Revisión semanal — dom 13 dic 2026
+- TikTok (6-10 dic, 7 vídeos): caja de zapatos 966 (el mejor), crono Nuria 624, Pablo 9.000 € 603, Camino 387 (11 likes, el que más likes), facturé dic/cobro ene 334, respuesta @Enmetalico 276, 31 dic 271. Seguidores 42 → 48 (+6, la mejor semana desde oct). Comentarios 0.
+- Instagram reels: Pablo 154, Camino 140, caja 121, facturé 56, 31 dic 15, crono (app) 9. Skip rate: caja/Camino 40 %, Pablo 50 %, crono 67 %, 31 dic 82 % (portada de texto quieta) → los que empiezan con escena en movimiento retienen mejor.
+- Facebook: 31 dic 222, Pablo 220, Camino 197, caja 136, crono 59, facturé 5. YouTube: mirar en la app (no sale en Metricool). Lo subido a mano 11-13 dic aún no aparece.
+- Qué funciona: escena cotidiana de TÚ con problema reconocible (caja de tiques) + cifra (Pablo 9.000 €); motivador = más likes. Qué NO: vídeo centrado en la app (crono: el peor en IG y FB otra vez) y portadas de texto quieto al inicio.
+- Cambios esta semana: (1) formato «¿Hacienda se entera?» con monigote + narrador (Stickman Animator, sin voz de Cyn) → primero Wallapop; (2) el Kit solo en los últimos 10 s (clip real de Cyn), nunca vídeo-app; (3) primer segundo SIEMPRE con movimiento + gancho arriba (montaje.py); (4) contestar cada comentario en la 1.ª hora.
+- Carruseles semana 51 (carrusel_sem51/, a mano porque Metricool free está agotado hasta el 1 ene): vie 18 «Lotería: cuánto se queda Hacienda» (amarillo; AEAT: 40.000 € exentos por décimo, 20 % del resto; Gordo 72.000 €/328.000 €; exento compartido se reparte); sáb 19 «Wallapop/Vinted: ¿Hacienda se entera?» (estilo periódico; DAC7/Ley 13/2023, 30 ventas o 2.000 €, modelo 238). TikTok fotos a_tk/b_tk + IG a_ig/b_ig + FB car_a_fb/car_b_fb.mp4.
+- Historias semana (historias/dic2/): IVA respuesta (Plazos, dom 13), Plazos enero 1 feb (Plazos), Calculadora (Calculadora, pegatina enlace), Kit enero sin sustos (Kit, pegatina enlace). En historias NO poner «comenta KIT» (no se puede comentar) → «toca el enlace».
+- Motivador: «Nadie ve» hoy dom 13; dom 20 «El árbol» o «Tienda» (monigote).
+- Herramienta propuesta: vidIQ ya está conectado → buscar sonidos de tendencia de TikTok y vídeos «outlier» del nicho para copiar formatos.
