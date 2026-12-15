@@ -203,3 +203,6 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
   * Historia: premisa visual absurda/alto riesgo que se entiende sin audio en el 1er segundo (hombre que cargó 60 kg 20 años y ahora sale volando; juego mortal con mesa de comida 2 min). Diálogo cómico continuo, serie con capítulos.
   * Cuentas de nicho fijo: mismo estilo y personajes siempre.
   * ACCIÓN: hecho Roman_estilo_limpio.mp4 (sin subtítulos/zoom) para A/B. Próximos C2: personas «a lo fruta» (piel color fruta, pelo como hojas/fruta), color natural, planos enteros, premisas visuales absurdas.
+- 14 dic 23:21 FEEDBACK Cyn: «El casting» (estilo limpio, sin subtítulos, 13 planos enteros, 100 s) = EL MEJOR hasta ahora, le gusta muchísimo. Subidos todos los vídeos del lun 14. Objetivo: viralizar AMBAS cuentas → aplicar estilo limpio + historias copiadas de ejemplos virales también en C1.
+
+- 15 dic: Vago en pijama (C1, 52 s, estilo limpio + cartel Comenta KIT) terminado. work/pijama.
