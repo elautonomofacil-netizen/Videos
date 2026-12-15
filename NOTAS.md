@@ -206,3 +206,6 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 14 dic 23:21 FEEDBACK Cyn: «El casting» (estilo limpio, sin subtítulos, 13 planos enteros, 100 s) = EL MEJOR hasta ahora, le gusta muchísimo. Subidos todos los vídeos del lun 14. Objetivo: viralizar AMBAS cuentas → aplicar estilo limpio + historias copiadas de ejemplos virales también en C1.
 
 - 15 dic: Vago en pijama (C1, 52 s, estilo limpio + cartel Comenta KIT) terminado. work/pijama.
+
+- 15 dic: Frutinovela El carro cap1 (C2, 67 s, 13 planos, estilo a lo fruta, copia de ej12/e6) terminado. work/coche. Corta cuando Beto mete la mano al bolsillo.
+- 15 dic 07:54 Cyn: quiere también vídeos estilo PIXAR (p. ej. la cena del autónomo podría ser Pixar). Próximo C1 = Pixar.
