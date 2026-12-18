@@ -219,3 +219,4 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 18 dic: Navidad abuela cap1 terminado (55 s, C2) → subir 22–23 dic. Cap2 idea: la familia corre a casa de Rosa.
 - 18 dic: El carro cap3 terminado (~52 s): Valeria hermana de Beto, Beto heredero que renunció al dinero, padre enfermo, sobre con foto, final «¿Buscabas esto?» (llaves). Para sáb 19/dom 20.
 - 18 dic 15:31 ejemplos Pixar→realidad (3): historia ~20-35 s y final real de ~5-6 s con cortes rápidos (1-1,5 s por plano) y «aura». Rehecho tail2 (icono→resultado→sudadera + Comenta KIT, 5,9 s) en los 4 pixar/*_con_Kit_real.mp4.
+- 18 dic 15:37 Cyn: en ALGUNOS Pixar cortar sin «Comenta KIT» y saltar directo a la realidad. Rehechos: Hugo y Grapa = sin CTA ni texto (tail3); Álex y Anuncio = con texto KIT (tail2). Ejemplo C2 «chica con faja en la uni/concurso de belleza» (v2): premisa de disfraz que se descubre en un concurso → adaptar SIN burla del cuerpo ni contenido sexualizado.
