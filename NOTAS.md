@@ -217,3 +217,4 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 18 dic 00:5x: El carro cap2 terminado (58 s, 9 planos, final mujer mandarina «Beto… sabía que te encontraría aquí»). Sale vie 18 14:00 C2.
 - 18 dic 07:57 Cyn/comentario: idea de giro «busca las llaves… y NO las tiene» (misterio) → usar como técnica en próximas series: el giro esperado se frustra al final del capítulo.
 - 18 dic: Navidad abuela cap1 terminado (55 s, C2) → subir 22–23 dic. Cap2 idea: la familia corre a casa de Rosa.
+- 18 dic: El carro cap3 terminado (~52 s): Valeria hermana de Beto, Beto heredero que renunció al dinero, padre enfermo, sobre con foto, final «¿Buscabas esto?» (llaves). Para sáb 19/dom 20.
