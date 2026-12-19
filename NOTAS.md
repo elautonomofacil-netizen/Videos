@@ -228,3 +228,5 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 19 dic 10:40 Cyn: PRIORIDAD INSTAGRAM (ahí funciona). TikTok va fatal. Empezado El carro cap4 (work/coche4).
 
 - 19 dic: Frutinovela_El_carro_cap4.mp4 (C2, 46.8 s, work/coche4). Final «Ahora te tengo que contar la verdad sobre tu madre» / Beto «¿Mi… madre?». TAAFT rechaza la ref del padre (cree que es menor) → padre descrito solo en texto. Siguiente serie: El parque de los 500 dólares (work/parque).
+
+- 19 dic: Frutinovela_Parque_500_cap1.mp4 (C2, 63 s, 9 planos, work/parque) — copia formato ej15b(4). Tono (limón) compra parque abandonado a Don Chuy (higo) por $500; luces de la noria se encienden solas; trampilla bajo el carrusel → luz dorada «No… manches». Sin refs (todo descrito en texto). OJO TAAFT: con «smashes» el Generate no hacía nada.
