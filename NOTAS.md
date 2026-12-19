@@ -222,3 +222,5 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 18 dic 15:37 Cyn: en ALGUNOS Pixar cortar sin «Comenta KIT» y saltar directo a la realidad. Rehechos: Hugo y Grapa = sin CTA ni texto (tail3); Álex y Anuncio = con texto KIT (tail2). Ejemplo C2 «chica con faja en la uni/concurso de belleza» (v2): premisa de disfraz que se descubre en un concurso → adaptar SIN burla del cuerpo ni contenido sexualizado.
 
 - 18 dic: Frutinovela_Traje_rentado_cap1.mp4 (C2, 59.8 s, 8 planos, work/traje). Cortes: t1:0:7.95 t2:0:3.7 t2:5.4:7.95 t3:0.8:7.95 t4:0:7.95 t5:0.8:7.95 t6:0:7.95 t7:0:7.95 t8:0.8:7.95. Terminado, NO es para hoy.
+
+- 19 dic (Cyn): C2 → los de fruta funcionan, seguir igual. C1 → los Pixar/IA estilizados NO funcionan de momento; SÍ funcionan dibujos animados y IA con personas realistas (el del pijama: 6k en YouTube C1, nuevo récord). Prioridad C1: personas realistas + dibujos. Bajar Pixar.
