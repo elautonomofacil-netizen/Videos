@@ -224,3 +224,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 18 dic: Frutinovela_Traje_rentado_cap1.mp4 (C2, 59.8 s, 8 planos, work/traje). Cortes: t1:0:7.95 t2:0:3.7 t2:5.4:7.95 t3:0.8:7.95 t4:0:7.95 t5:0.8:7.95 t6:0:7.95 t7:0:7.95 t8:0.8:7.95. Terminado, NO es para hoy.
 
 - 19 dic (Cyn): C2 → los de fruta funcionan, seguir igual. C1 → los Pixar/IA estilizados NO funcionan de momento; SÍ funcionan dibujos animados y IA con personas realistas (el del pijama: 6k en YouTube C1, nuevo récord). Prioridad C1: personas realistas + dibujos. Bajar Pixar.
+
+- 19 dic 10:40 Cyn: PRIORIDAD INSTAGRAM (ahí funciona). TikTok va fatal. Empezado El carro cap4 (work/coche4).
+
+- 19 dic: Frutinovela_El_carro_cap4.mp4 (C2, 46.8 s, work/coche4). Final «Ahora te tengo que contar la verdad sobre tu madre» / Beto «¿Mi… madre?». TAAFT rechaza la ref del padre (cree que es menor) → padre descrito solo en texto. Siguiente serie: El parque de los 500 dólares (work/parque).
