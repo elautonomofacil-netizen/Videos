@@ -241,3 +241,5 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - Metricool gratis agotado hasta 1 ene → carruseles y subidas a mano. Carruseles vie 25/sáb 26: preparar el jueves (Navidad: «¿Hacienda se queda parte de tu cesta/aguinaldo?» y «Plazos enero 2027»).
 - Motivador: esta semana no hubo (Árbol estaba en la lista de descartes) → hacer uno nuevo realista.
 - Propuesta: mover ManyChat («Comenta KIT») al reel del pijama, que es el que más gente ve.
+
+- 20 dic Cyn: en Parque 500 se oía INGLÉS (plano 8, murmullo «Do I go home…/Oh I saw you») → p8 silenciado y re-subido. NUEVA REGLA de control: pasar whisper en inglés (language=en) a cada vídeo final; si sale cualquier palabra en inglés que no sea traducción del diálogo → cortar o silenciar. Cyn ve comentarios en IG con «varios errores». MOTIVADORES = DIBUJO ANIMADO como sus ejemplos (no realistas). Fijarse MUCHO en los ejemplos para todos los vídeos.
