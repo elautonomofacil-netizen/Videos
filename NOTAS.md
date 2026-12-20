@@ -259,3 +259,5 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 20 dic Cyn: además del carrusel, VÍDEO del sorteo (work/sorteov). REGLA: en algunos vídeos C1 → PROBLEMA → SOLUCIÓN (app del Kit) → que la gente sienta la NECESIDAD de tenerlo. Cyn cambia Gumroad el lun 21.
 
 - 21 dic: Frutinovela_Portero_gimnasio_cap1.mp4 (C2, 120 s, 22 cortes, subtítulos palabra a palabra Poppins blanco borde negro) — copia de ej20/v1. Toño rehecho (el verde parecía Shrek → moreno tamarindo). work/gym.
+
+- 21 dic Cyn: portero bien pero DEMASIADOS SILENCIOS / hablan lento → la gente se va. REGLA: recortar automáticamente todo silencio >0,35 s entre frases (palabras de whisper) y acelerar 1,06; objetivo: siempre hay voz o acción. Portero rehecho: 120 s → 88,5 s.
