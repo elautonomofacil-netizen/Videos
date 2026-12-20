@@ -255,3 +255,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - CLAVES: (1) 80-95 s en C2, 15-20 planos, muchos lugares/saltos de tiempo; (2) humillación → giro → promesa de venganza/superación (gancho parte 2); (3) SUBTÍTULOS quemados palabra a palabra (lo llevan los 3); (4) C1: comparación «pagaste X / yo lo mismo por casi nada» → «¿de dónde lo sacaste?» → clip real.
 
 - 20 dic Cyn APRUEBA: precio 9,99 € IVA incluido (en Gumroad = 8,26 € + 21 % IVA) y SORTEO 5 Kits en IG: 21-31 dic, ganadores 1 ene. Hecho: sorteo/ (carrusel ig/tk 4 + historia), bases-sorteo.html (enlace en pie de la web). PENDIENTE: Cyn cambia precio en Gumroad y borra PRIMEROS20 → luego yo actualizo index.html (15,86→9,99). Organizador en bases: «El Autónomo Fácil» (sin nombre del padre, no publicar datos personales).
+
+- 20 dic Cyn: además del carrusel, VÍDEO del sorteo (work/sorteov). REGLA: en algunos vídeos C1 → PROBLEMA → SOLUCIÓN (app del Kit) → que la gente sienta la NECESIDAD de tenerlo. Cyn cambia Gumroad el lun 21.
+
+- 21 dic: Frutinovela_Portero_gimnasio_cap1.mp4 (C2, 120 s, 22 cortes, subtítulos palabra a palabra Poppins blanco borde negro) — copia de ej20/v1. Toño rehecho (el verde parecía Shrek → moreno tamarindo). work/gym.
