@@ -243,3 +243,5 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - Propuesta: mover ManyChat («Comenta KIT») al reel del pijama, que es el que más gente ve.
 
 - 20 dic Cyn: en Parque 500 se oía INGLÉS (plano 8, murmullo «Do I go home…/Oh I saw you») → p8 silenciado y re-subido. NUEVA REGLA de control: pasar whisper en inglés (language=en) a cada vídeo final; si sale cualquier palabra en inglés que no sea traducción del diálogo → cortar o silenciar. Cyn ve comentarios en IG con «varios errores». MOTIVADORES = DIBUJO ANIMADO como sus ejemplos (no realistas). Fijarse MUCHO en los ejemplos para todos los vídeos.
+
+- 20 dic: Frutinovela_El_carro_cap5.mp4 (C2, 49 s, work/coche5). Madre viva, se fue con la mitad del dinero, «vive en tu barrio» → «¿Doña Carmen, la de los tamales?». Control de inglés OK (solo traducciones). Sin refs; personajes por texto.
