@@ -230,3 +230,14 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 19 dic: Frutinovela_El_carro_cap4.mp4 (C2, 46.8 s, work/coche4). Final «Ahora te tengo que contar la verdad sobre tu madre» / Beto «¿Mi… madre?». TAAFT rechaza la ref del padre (cree que es menor) → padre descrito solo en texto. Siguiente serie: El parque de los 500 dólares (work/parque).
 
 - 19 dic: Frutinovela_Parque_500_cap1.mp4 (C2, 63 s, 9 planos, work/parque) — copia formato ej15b(4). Tono (limón) compra parque abandonado a Don Chuy (higo) por $500; luces de la noria se encienden solas; trampilla bajo el carrusel → luz dorada «No… manches». Sin refs (todo descrito en texto). OJO TAAFT: con «smashes» el Generate no hacía nada.
+
+## Revisión semanal — dom 20 dic 2026
+- IG C1 (reels 13-19 dic): «Vago en pijama» 858 vistas / 35 likes / 2 guardados / skip 22 % (RÉCORD, personas realistas) · «App a los 16» (19 dic) 194 / 6 likes / skip 35 % · Gemelos Frutinovela 143 · Gemelos Kit 123 · Wallapop 128 · Carta Hacienda 70 (skip 74 %, el peor).
+- TikTok C1 (solo lo que publica Metricool): Wallapop 597 · gemelos 276 (4 comentarios) · carta 267 · pijama 257. Likes 1-2 por vídeo. TikTok sigue plano.
+- YouTube C1: pijama 6k (dato de Cyn). FB: no revisado (gratis agotado/no relevante).
+- C2 (Fruti Novelas TV) NO está en Metricool → números por capturas de Cyn. El carro cap 1 ~120k IG.
+- Qué funciona: C1 = PERSONAS REALISTAS con historia cotidiana y giro (pijama); C2 = frutinovelas en serie con cliffhanger. Qué no: Pixar/estilizados en C1, ganchos de «carta/IVA» (skip 74 %).
+- Cambios semana 52: C1 → solo personas realistas (y dibujos) con giro, Kit solo al final; C2 → series (El carro 4-5, Parque 500, Traje rentado 2), prioridad Instagram; TikTok sin esfuerzo extra.
+- Metricool gratis agotado hasta 1 ene → carruseles y subidas a mano. Carruseles vie 25/sáb 26: preparar el jueves (Navidad: «¿Hacienda se queda parte de tu cesta/aguinaldo?» y «Plazos enero 2027»).
+- Motivador: esta semana no hubo (Árbol estaba en la lista de descartes) → hacer uno nuevo realista.
+- Propuesta: mover ManyChat («Comenta KIT») al reel del pijama, que es el que más gente ve.
