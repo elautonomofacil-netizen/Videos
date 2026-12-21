@@ -263,3 +263,5 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 21 dic Cyn: portero bien pero DEMASIADOS SILENCIOS / hablan lento → la gente se va. REGLA: recortar automáticamente todo silencio >0,35 s entre frases (palabras de whisper) y acelerar 1,06; objetivo: siempre hay voz o acción. Portero rehecho: 120 s → 88,5 s.
 
 - 21 dic Cyn: (1) PRODUCIR SIN PARAR: al terminar un vídeo empezar otro en la web sin esperar; rotar C2 frutinovelas + C1 Pixar/dibujos/realistas. (2) personajes cambian entre planos → describirlos SIEMPRE igual y, cuando la web lo acepte, subir fotograma del personaje como referencia. (3) Pixelado: la web da 480x864 → limpio.py ahora escala lanczos + unsharp y crf 16 (mejora algo, no milagros). (4) Vídeo «granja de móviles» (generaconjohan) = bots para inflar vistas → NO hacerlo (prohibido por Instagram/TikTok, riesgo de ban).
+
+- 21 dic Cyn: NO ampliar los vídeos (se ven peor ampliados) → limpio.py deja la resolución nativa de la web (480x864); el clip real se reduce a 480x864 al juntarlo. Cyn ya subió los carruseles de la lotería y de Wallapop.
