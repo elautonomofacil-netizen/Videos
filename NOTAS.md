@@ -273,3 +273,4 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 21 dic: TAAFT también bloquea algo de: «front door», «doorway», «seen from inside», «line of white salt», «kneel», «pour». Con «entrance hall… spread salt in front of the entrance» pasó.
 - 21 dic: TAAFT bloquea también «window» / «inside» (y door/doorway). Evitarlas.
 - 21 dic: Frutinovela_Trato_diablo_cap1.mp4 (C2, 59.7 s, 15 planos, work/diablo, copia ej20/v2). Cortes en work/diablo/guion.md. Chuy verde parecía Shrek → amarillo plátano. Siguiente: C1 realista «Cena de Nochebuena» (work/cena).
+- 21 dic: Realista_Cena_Nochebuena_con_Kit_real.mp4 (C1, 32.7 s, work/cena, 6 planos realistas Tomás/Nuria + tail2). Siguiente: C2 El trato con el diablo parte 2 (work/diablo2, e1 lanzado 09:05 UTC).
