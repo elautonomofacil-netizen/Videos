@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,"DejaVu Sans",sans-serif}
+.p{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 80px}
+.dark{background:#0F1733;color:#FAF6EE}.green{background:#1E8E5A;color:#fff}.cream{background:#FAF6EE;color:#0F1733}
+.k{font-weight:800;font-size:64px;letter-spacing:6px;text-transform:uppercase;opacity:.85}
+.huge{font-weight:900;font-size:330px;line-height:.95;letter-spacing:-8px}
+.h{font-weight:900;font-size:120px;line-height:1.02;letter-spacing:-2px}
+.m{font-weight:700;font-size:62px;line-height:1.25;margin-top:40px}
+.s{font-weight:600;font-size:44px;line-height:1.35;margin-top:40px;opacity:.85}
+.n{width:230px;height:230px;border-radius:50%;background:#fff;color:#1E8E5A;font-weight:900;font-size:160px;display:flex;align-items:center;justify-content:center;margin-bottom:60px}
+.cream .n{background:#1E8E5A;color:#fff}
+.gift{font-size:220px;line-height:1;margin-bottom:30px}
+.pill{margin-top:60px;background:#5FD39A;color:#0F1733;font-weight:900;font-size:70px;padding:34px 60px;border-radius:999px}
+.ring{width:860px;height:860px;border-radius:50%;background:#1E8E5A;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff}
+</style></head><body><div id="r"></div><script>
+const P={
+v1:`<div class="p dark"><div class="k">Sorteamos</div><div class="huge" style="color:#5FD39A">5</div><div class="h">KITS DEL AUTÓNOMO 2027</div><div class="gift" style="margin-top:50px">🎁</div></div>`,
+v2:`<div class="p green"><div class="n">1</div><div class="h">Síguenos</div><div class="m">@elautonomofacil</div></div>`,
+v3:`<div class="p cream"><div class="n">2</div><div class="h">Dale like</div><div class="m">a este vídeo ❤️</div></div>`,
+v4:`<div class="p green"><div class="n">3</div><div class="h">Comenta KIT</div><div class="m">y menciona a un amigo autónomo</div></div>`,
+v5:`<div class="p dark"><div class="k">Del 21 al 31 de diciembre</div><div class="h" style="margin-top:40px">Ganadores el <span style="color:#5FD39A">1 de enero</span></div><div class="pill">Comenta KIT 👇</div><div class="s">+18 · Solo España · Bases en la bio<br>Instagram no patrocina este sorteo</div></div>`,
+cover:`<div class="p dark"><div class="ring"><div style="font-size:300px;line-height:1">🎁</div><div style="font-weight:900;font-size:110px;margin-top:20px">SORTEO</div></div></div>`,
+st1:`<div class="p dark"><div class="k">🎄 Sorteo de Navidad</div><div class="huge" style="color:#5FD39A;margin-top:30px">5</div><div class="h">Kits del Autónomo 2027</div><div class="s">Facturas, IVA, IRPF y plazos<br>todo en una app</div><div class="pill">¡Participa! 👇</div></div>`,
+st2:`<div class="p green"><div class="k">Cómo participar</div><div class="m" style="text-align:left;margin-top:70px;font-size:72px;line-height:1.6">1 · Síguenos<br>2 · Like al post del sorteo<br>3 · Comenta KIT y menciona a un amigo</div></div>`,
+st3:`<div class="p cream"><div class="k" style="color:#1E8E5A">Fechas</div><div class="h" style="margin-top:40px">21 → 31<br>de diciembre</div><div class="m">Ganadores: 1 de enero<br>(+2 suplentes)</div><div class="s">+18 · Solo España · Bases completas en el enlace de la bio.<br>Instagram no patrocina ni gestiona este sorteo.</div></div>`};
+document.getElementById('r').innerHTML=P[new URLSearchParams(location.search).get('p')];
+</script></body></html>
