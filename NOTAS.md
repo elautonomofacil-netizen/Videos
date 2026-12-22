@@ -295,3 +295,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - 21 dic 23:11 Gumroad = 8,25 € (+IVA ≈ 9,98 €, se ve 9,99/10 según redondeo). Web: 9,99 €.
 - 21 dic 23:12 Cyn borró PRIMEROS20. Precio limpio 9,98 €.
 - 21 dic: Frutinovela_El_carro_cap6_FINAL.mp4 (C2, 75 s, 15 planos, work/coche6). ÚLTIMO de la serie. Parque cap2 en marcha (work/parque2, p1 lanzado 22:16 UTC).
+
+## 22 dic — Parque 500 cap2 TERMINADO
+- cuenta2/Frutinovela_Parque_500_cap2.mp4 (71,7 s, 16 planos, work/parque2). Etiqueta dinero arriba: TOÑO $500 → $2.000.000. Final en suspense (don Chuy trepa la noria con pala) → pide cap3 si funciona (>20k).
+- TAAFT bloquea "ferris wheel"/"wheel" (y quizá "Otra vez"): usar "carnival ride" en descripción y "noria" solo en el diálogo.
