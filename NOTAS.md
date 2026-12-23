@@ -311,3 +311,8 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 
 ## 23 dic — Factura nunca cobrada TERMINADO
 - realista/Realista_Factura_nunca_cobrada_con_Kit_real.mp4 (36 s, C1, 6 planos Laura/Diego/Marta + tail2). Problema (cliente no paga, IVA ya pagado) → app → necesidad. Siguiente: Portero cap3 (work/gym3, p1 lanzado 11:42 con 1118 delante).
+
+## 23 dic — Portero del gimnasio cap3 TERMINADO
+- cuenta2/Frutinovela_Portero_gimnasio_cap3.mp4 (71,6 s, 16 planos, work/gym3). Apuesta excitante (se larga del gym / entrega el carro que pagó Daya) → Lalo gana → Toño se lleva el carro → «Me equivoqué de hombre». Sin etiquetas.
+- APRENDIDO: trim.py puede borrar frases que whisper no detecta en el montaje largo (p. ej. «Pónganle veinte kilos más») → comprobar que todas las frases del guion están en words.json; si falta alguna, montar por bloques (trim A + clip sin trim + trim B) y añadir las palabras a mano.
+- Siguiente: «Se rieron del albañil» (work/albanil, a1 lanzado 22:30 con 602 delante).
