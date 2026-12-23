@@ -308,3 +308,6 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - Cola TAAFT de madrugada/mañana: 400-900 delante (~20-30 min/plano).
 - 23 dic 10:35 Cyn: le gusta Portero 2, pero en los RETOS/APUESTAS poner algo más EXCITANTE que «pedir perdón» (p. ej. que el perdedor deje el gimnasio, se rape, entregue el coche, trabaje gratis…). Aplicar en todos los vídeos con apuesta → Portero cap3: «si pierdes, te largas del gimnasio y le das tu coche a mi hermano».
 - 23 dic 10:37 Cyn: las ETIQUETAS DE DINERO arriba (barra fija) son «una tontería» → NO ponerlas. Solo si van en la FRENTE/encima de la cabeza de cada personaje como en los ejemplos (siguiendo a la persona); si no se puede hacer bien, no ponerlas. Mesero cap1 re-exportado sin etiquetas.
+
+## 23 dic — Factura nunca cobrada TERMINADO
+- realista/Realista_Factura_nunca_cobrada_con_Kit_real.mp4 (36 s, C1, 6 planos Laura/Diego/Marta + tail2). Problema (cliente no paga, IVA ya pagado) → app → necesidad. Siguiente: Portero cap3 (work/gym3, p1 lanzado 11:42 con 1118 delante).
