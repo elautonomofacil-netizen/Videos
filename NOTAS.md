@@ -302,3 +302,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 
 ## 23 dic — Portero del gimnasio cap2 TERMINADO
 - cuenta2/Frutinovela_Portero_gimnasio_cap2.mp4 (94,7 s, 16 planos, work/gym2). Entrenamiento con Toño → rótulo SEIS MESES DESPUÉS → Lalo fuerte vuelve al gym, rechaza a Daya, reto de Rocco → «Esto se va a poner muy feo» (pide cap3).
+
+## 23 dic — Se rieron del mesero cap1 TERMINADO
+- cuenta2/Frutinovela_Se_rieron_del_mesero_cap1.mp4 (98,4 s, 16 planos, work/mesero). Formato «Se rieron de él» (102K): pareja rica humilla al mesero Chema → don Arturo revela que le vendió el restaurante → Chema los echa. Etiquetas VALERIA $5.000.000 / CHEMA $80 → CHEMA $12.000.000.
+- Cola TAAFT de madrugada/mañana: 400-900 delante (~20-30 min/plano).
