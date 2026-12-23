@@ -299,3 +299,6 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 ## 22 dic — Parque 500 cap2 TERMINADO
 - cuenta2/Frutinovela_Parque_500_cap2.mp4 (71,7 s, 16 planos, work/parque2). Etiqueta dinero arriba: TOÑO $500 → $2.000.000. Final en suspense (don Chuy trepa la noria con pala) → pide cap3 si funciona (>20k).
 - TAAFT bloquea "ferris wheel"/"wheel" (y quizá "Otra vez"): usar "carnival ride" en descripción y "noria" solo en el diálogo.
+
+## 23 dic — Portero del gimnasio cap2 TERMINADO
+- cuenta2/Frutinovela_Portero_gimnasio_cap2.mp4 (94,7 s, 16 planos, work/gym2). Entrenamiento con Toño → rótulo SEIS MESES DESPUÉS → Lalo fuerte vuelve al gym, rechaza a Daya, reto de Rocco → «Esto se va a poner muy feo» (pide cap3).
