@@ -324,3 +324,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 ## 24 dic — Hacienda Vinted (C1) TERMINADO
 - realista/Realista_Hacienda_Vinted_con_Kit_real.mp4 (43 s, 6 planos Sara/Pablo + tail2). DAC7: >30 ventas o >2.000 €/año; ropa propia vendida con pérdida normalmente no tributa; comprar para revender = negocio.
 - Siguiente: C2 «Se rieron del mesero» cap2 (work/mesero2, n1 lanzado 04:45 con 410 delante).
+
+## Frutinovela «Se rieron del mesero» cap2 (24 dic) — cuenta2/Frutinovela_Se_rieron_del_mesero_cap2.mp4
+- 16 planos, 60 s, sin etiquetas de dinero. Valeria (exnovia) pide trabajo a Chema; su primer cliente es Ricardo arruinado.
+- Lección: trim.py no quita pausas cuando whisper estira palabras sobre el silencio; usé segs2.py (energía por 0,1 s, umbral 9) en work/mesero2 para cortar pausas antes de limpio.py, sin trim.
