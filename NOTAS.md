@@ -320,3 +320,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 ## 24 dic — Se rieron del albañil cap1 TERMINADO
 - cuenta2/Frutinovela_Se_rieron_del_albanil_cap1.mp4 (87 s, 16 planos, work/albanil). Apuesta: si paga al contado, el vendedor le lava el carro un año. Beto rehecho de verde (parecía Shrek) a marrón dátil.
 - Siguiente: C1 realista «¿Hacienda se entera si vendo en Vinted?» (work/vinted).
+
+## 24 dic — Hacienda Vinted (C1) TERMINADO
+- realista/Realista_Hacienda_Vinted_con_Kit_real.mp4 (43 s, 6 planos Sara/Pablo + tail2). DAC7: >30 ventas o >2.000 €/año; ropa propia vendida con pérdida normalmente no tributa; comprar para revender = negocio.
+- Siguiente: C2 «Se rieron del mesero» cap2 (work/mesero2, n1 lanzado 04:45 con 410 delante).
