@@ -332,3 +332,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 
 ## 24 dic — Hacienda Bizum (C1) TERMINADO
 - realista/Realista_Hacienda_Bizum_con_Kit_real.mp4 (33,7 s, 6 planos Laura peluquera / Andrés asesor + tail2). Dato (nota AEAT 15/12/2025): desde febrero 2026 los bancos informan cada mes de lo cobrado por Bizum de negocio por autónomos/empresas; particulares no. b3 repetido: TAAFT puso logo inventado en el delantal → añadir «plain … apron with no print and no text».
+- TAAFT muestra el tiempo restante («7m 42s left») junto a «Waiting in queue» (me lo señaló Cyn 27 dic). Status JS nuevo: añadir \d+m \d+s left a la regex y programar el send_later con ese tiempo + 1-2 min.
+
+## 27 dic — La abuela millonaria cap1 TERMINADO (MÉTODO INTRIGA)
+- cuenta2/Frutinovela_Abuela_millonaria_cap1.mp4 (94 s, 18 planos, work/abuela). Secreto en 0 s, coletilla «pensión de abuelita», giro notario, final abierto «a quién le dejo todo». Pausas cortadas con segs2.py (energía), sin trim.
