@@ -336,3 +336,8 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 
 ## 27 dic — La abuela millonaria cap1 TERMINADO (MÉTODO INTRIGA)
 - cuenta2/Frutinovela_Abuela_millonaria_cap1.mp4 (94 s, 18 planos, work/abuela). Secreto en 0 s, coletilla «pensión de abuelita», giro notario, final abierto «a quién le dejo todo». Pausas cortadas con segs2.py (energía), sin trim.
+
+## Revisión semanal — dom 27 dic 2026
+- Semana floja de publicaciones (Navidad; el 24 no se subió nada). C1 TikTok: Nochebuena 305 · Factura 193 (vs semana anterior: Lotería carrusel 844, Wallapop carrusel 562, gemelos 390). C1 IG: Factura 152 (skip 50 %), Nochebuena 128 (skip 41 %); sorteo 10-22 vistas y 1 comentario → el sorteo NO está tirando. Semana anterior IG: pijama 858 vistas/35 likes (skip 22 %), discoteca 407 (skip 25 %).
+- LECCIÓN: en IG las historias que abren con una humillación/conflicto (pijama, discoteca) tienen la mitad de skip que los realistas que abren explicando (factura). Bizum (26 dic) y C2 aún sin datos en Metricool.
+- CAMBIOS semana 28 dic-3 ene: (1) C1 también con método intriga: primera frase = conflicto/humillación o secreto, nunca explicación; (2) publicar todos los días (C1 18:00, C2 14:00/20:00); (3) carruseles útiles siguen siendo lo mejor de TikTok C1 → retomar en enero cuando Metricool se reinicie (1 ene) — esta semana NO se programan (cuota agotada); (4) sorteo: recordatorio final 30-31 dic en historias, sin gastar más en él; (5) falta motivador esta semana.
