@@ -344,3 +344,8 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 
 ## 27 dic — La abuela millonaria cap2 TERMINADO
 - cuenta2/Frutinovela_Abuela_millonaria_cap2.mp4 (69 s, 16 planos, work/abuela2). Abre con «A ustedes les dejo… nada», plan secreto de Paola, giro: la abuela lo grabó todo; final abierto «Nico, diles quién es tu verdadero padre». Cola rápida por la tarde (~20 min/plano).
+
+## 28 dic — La inocentada de Hacienda (C1) TERMINADO
+- realista/Realista_Inocentada_Hacienda_con_Kit_real.mp4 (41,8 s, 7 planos Laura/Andrés + tail2, work/inocentes). Método intriga en C1: abre con «¡Me ha llegado una multa de Hacienda de 3.000 €!», giro «es una inocentada», giro 2 «lo que no es broma: en enero presentas el IVA». Para hoy 28 dic 18:00 (Día de los Inocentes).
+- TAAFT: a las 15:20 la cola se colgó y al recargar dio «Something went wrong» al relanzar → el vídeo pendiente apareció solo al recargar ~16:00. LECCIÓN: no relanzar si hay uno pendiente; esperar y recargar.
+- abuela3: q4 FINAL (q4:0:7.95); q3 rechazado (Julián con bigote) → repetir con «clean-shaven, no mustache».
