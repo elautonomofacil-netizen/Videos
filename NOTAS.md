@@ -349,3 +349,8 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - realista/Realista_Inocentada_Hacienda_con_Kit_real.mp4 (41,8 s, 7 planos Laura/Andrés + tail2, work/inocentes). Método intriga en C1: abre con «¡Me ha llegado una multa de Hacienda de 3.000 €!», giro «es una inocentada», giro 2 «lo que no es broma: en enero presentas el IVA». Para hoy 28 dic 18:00 (Día de los Inocentes).
 - TAAFT: a las 15:20 la cola se colgó y al recargar dio «Something went wrong» al relanzar → el vídeo pendiente apareció solo al recargar ~16:00. LECCIÓN: no relanzar si hay uno pendiente; esperar y recargar.
 - abuela3: q4 FINAL (q4:0:7.95); q3 rechazado (Julián con bigote) → repetir con «clean-shaven, no mustache».
+
+## 28 dic — La abuela millonaria cap3 TERMINADO
+- cuenta2/Frutinovela_Abuela_millonaria_cap3.mp4 (70 s, 16 planos, work/abuela3). Revela que Nico es hijo de Julián (prueba de ADN), Julián echa a Paola, castigo: mesero en el restaurante de Nico. Final abierto «el cliente siempre tiene la razón» → parte 4 (Julián de mesero).
+- TAAFT pinta a Julián con bigote si no se pone «clean-shaven with no mustache and no beard». Para evitar zoom: «Locked-off static camera on a tripod, the framing never changes, no push-in» funcionó (q7b).
+- segs2 corta palabras en voces bajas (q10 «Me dejaste», q8 «señor»): revisar whisper de tight.mp4 y ajustar a mano.
