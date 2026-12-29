@@ -357,3 +357,12 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 
 ## 28 dic noche — Los regalos de Laura (C1) TERMINADO
 - realista/Realista_Regalos_clientas_con_Kit_real.mp4 (37 s, 7 planos Laura/Andrés + tail2, work/regalos). Para mar 29 dic 18:00. Dato: atenciones a clientes deducibles hasta el 1 % de la cifra de negocios (art. 15.e LIS, IRPF estimación directa), con factura a nombre del autónomo.
+
+## 29 dic 11:47 — Cyn no subió nada el 28 → calendario corrido un día
+- Hoy 29: 14:00 C2 Mesero cap2 · 18:00 C1 Inocentada de Hacienda (descripción sin «hoy es el Día de los Inocentes») · 20:00 C2 Abuela cap2.
+- Mañana 30: 14:00 C2 Albañil cap1 · 18:00 C1 Regalos de Laura · 20:00 C2 Abuela cap3.
+- La charla de si seguimos o dejamos el proyecto: a partir del 2 ene (send_later trig_01BCYbKHBgXm2HQSt2ip1AX6, 2 ene 12:00).
+
+## 29 dic — La abuela millonaria cap4 TERMINADO
+- cuenta2/Frutinovela_Abuela_millonaria_cap4.mp4 (78,5 s, 16 planos, work/abuela4). Restaurante de Nico: Paola humilla a Julián de mesero con su nuevo novio Rodrigo (aguacate); giro: Rodrigo es el dueño del edificio y cierra el restaurante; Julián se planta; final abierto «la caja fuerte de mamá… mañana lo sabrán» → parte 5.
+- Cola TAAFT 29 dic de día: ~25 min/plano (1300-1500 delante). Añadir «with only adult customers in the background» en escenas con público.
