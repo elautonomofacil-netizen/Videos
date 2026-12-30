@@ -370,3 +370,8 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 ## 30 dic — Me han pagado menos (C1) TERMINADO
 - realista/Realista_Retencion_IRPF_con_Kit_real.mp4 (47 s, 9 planos Marta/Andrés + tail2, work/retencion). Para jue 31 dic 18:00. Dato: retención 15 % IRPF a profesionales (7 % los 3 primeros años); el pagador la ingresa y se descuenta en la renta.
 - TAAFT pone tazas con letras/emblemas en las mesas: añadir «No mugs, no cups, no papers and nothing written anywhere on the desk». Si sale, se puede tapar con ffmpeg delogo (m8).
+
+## Realista_Suministros_casa_con_Kit_real.mp4 (C1, «La luz de Marta», vie 1 ene 18:00) — 46,4 s
+- Marta (diseñadora) paga 200 € de luz; Andrés le explica que puede desgravar el 30 % de la parte proporcional (m² afectos) de luz/agua/internet si trabaja desde casa. Cierre: «propósito de año nuevo: apuntarlo todo en el Kit» + tail2.
+- Planos h1–h9 en work/suministros; h4 y h8 con taza/periódico tapados con delogo (originales h4raw/h8raw).
+- Lección: TAAFT sigue poniendo tazas con letras y periódicos en la mesa aunque se pida lo contrario; «speaking quickly in one breath without pauses» arregla los planos lentos.
