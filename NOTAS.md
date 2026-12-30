@@ -366,3 +366,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 ## 29 dic — La abuela millonaria cap4 TERMINADO
 - cuenta2/Frutinovela_Abuela_millonaria_cap4.mp4 (78,5 s, 16 planos, work/abuela4). Restaurante de Nico: Paola humilla a Julián de mesero con su nuevo novio Rodrigo (aguacate); giro: Rodrigo es el dueño del edificio y cierra el restaurante; Julián se planta; final abierto «la caja fuerte de mamá… mañana lo sabrán» → parte 5.
 - Cola TAAFT 29 dic de día: ~25 min/plano (1300-1500 delante). Añadir «with only adult customers in the background» en escenas con público.
+
+## 30 dic — Me han pagado menos (C1) TERMINADO
+- realista/Realista_Retencion_IRPF_con_Kit_real.mp4 (47 s, 9 planos Marta/Andrés + tail2, work/retencion). Para jue 31 dic 18:00. Dato: retención 15 % IRPF a profesionales (7 % los 3 primeros años); el pagador la ingresa y se descuenta en la renta.
+- TAAFT pone tazas con letras/emblemas en las mesas: añadir «No mugs, no cups, no papers and nothing written anywhere on the desk». Si sale, se puede tapar con ffmpeg delogo (m8).
