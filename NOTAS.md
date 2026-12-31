@@ -379,3 +379,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 ## 31 dic 14:21 — Cyn no subió nada el 29 ni el 30
 - El calendario se corre otra vez: hoy 31 se sube lo que tocaba el 29 (Mesero cap2 ya, Inocentada 18:00, Abuela cap2 20:00). Lo siguiente en cola: Albañil cap1, Regalos de Laura, Abuela cap3; luego Me han pagado menos (Retención), Abuela cap4, La luz de Marta.
 - Hablar el 2 ene si seguimos o no con el proyecto.
+
+## 31 dic — La abuela millonaria cap5 TERMINADO
+- cuenta2/Frutinovela_Abuela_millonaria_cap5.mp4 (74,4 s, 16 planos, work/abuela5). Casa de Rosa: Paola exige la caja fuerte, Rodrigo amenaza con la casa; giro: el edificio del restaurante siempre fue de Rosa (Rodrigo compró a un estafador) y se lo da a Nico; Rodrigo deja a Paola; Julián la rechaza; final abierto: carta de Lupita «mañana la leeremos todos» → parte 6.
+- Lecciones TAAFT: bloquea «young adult man in his twenties … elderly grandmother» («wording not allowed», sin lanzar y sin gastar contador) → NICO «an adult man about twenty-five». Papel en la mano → «a folded document that stays closed, only its blank back is visible» (si no, salen garabatos de texto).
