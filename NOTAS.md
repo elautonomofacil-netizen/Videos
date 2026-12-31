@@ -375,3 +375,7 @@ Idea propia: "Autónomo nuevo: cuánto pagas el primer año según tu comunidad"
 - Marta (diseñadora) paga 200 € de luz; Andrés le explica que puede desgravar el 30 % de la parte proporcional (m² afectos) de luz/agua/internet si trabaja desde casa. Cierre: «propósito de año nuevo: apuntarlo todo en el Kit» + tail2.
 - Planos h1–h9 en work/suministros; h4 y h8 con taza/periódico tapados con delogo (originales h4raw/h8raw).
 - Lección: TAAFT sigue poniendo tazas con letras y periódicos en la mesa aunque se pida lo contrario; «speaking quickly in one breath without pauses» arregla los planos lentos.
+
+## 31 dic 14:21 — Cyn no subió nada el 29 ni el 30
+- El calendario se corre otra vez: hoy 31 se sube lo que tocaba el 29 (Mesero cap2 ya, Inocentada 18:00, Abuela cap2 20:00). Lo siguiente en cola: Albañil cap1, Regalos de Laura, Abuela cap3; luego Me han pagado menos (Retención), Abuela cap4, La luz de Marta.
+- Hablar el 2 ene si seguimos o no con el proyecto.
